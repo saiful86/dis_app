@@ -26,6 +26,7 @@ class _EditRecordsViewState extends BaseStatefulPage<EditRecordsVM, EditRecordsV
       backgroundColor: AppColors.appBarColor,
       centerTitle: true,
       leading: IconButton(
+        tooltip: 'পিছনে যান',
         icon: Icon(Icons.arrow_back,color: Colors.white,),
         onPressed: (){
           //User user = Provider.of<UserProvider>(context,listen: false).user;
@@ -40,7 +41,8 @@ class _EditRecordsViewState extends BaseStatefulPage<EditRecordsVM, EditRecordsV
       title: Text(
        'রেকর্ড এডিট এর তালিকা',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 18,
           fontWeight: FontWeight.w500,
@@ -101,20 +103,8 @@ class _EditRecordsViewState extends BaseStatefulPage<EditRecordsVM, EditRecordsV
         Provider.of(context), Provider.of<UserProvider>(context).user);
   }
 
-  showSnackBar(String message, bool isSuccess ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isSuccess) {
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
   void toPwdFormIntro(PwdData pwdData) {

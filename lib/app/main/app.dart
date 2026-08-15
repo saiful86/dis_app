@@ -25,8 +25,19 @@ class App extends StatelessWidget {
 
     return MaterialApp(
         navigatorObservers: [routeObserver],
-        locale: const Locale('en', 'GB'),
+        // Bengali is the primary language for this app's users, so it drives
+        // the screen reader's default voice and the Bengali strings that
+        // GlobalMaterialLocalizations supplies for built-in widgets (date
+        // pickers, dialog buttons). The forms themselves stay bilingual; this
+        // does not change any text on screen.
+        //
+        // Mixed-script labels do not rely on this alone - see
+        // ScriptLocale.attribute, which tags each run so Bengali is spoken in a
+        // Bengali voice even if this locale is later made user-switchable.
+        locale: const Locale('bn', 'BD'),
         supportedLocales: const [
+          Locale('bn', 'BD'),
+          Locale('bn'),
           Locale('en', 'US'),
           Locale('en', 'GB'),
         ],

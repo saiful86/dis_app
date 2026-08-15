@@ -14,7 +14,7 @@ class IDCardPrintMobileView extends BasePageViewWidget<IDCardPrintVM> {
           padding: const EdgeInsets.all(10),
           child: Column(
             children: [
-              Image.asset('assets/images/ic_card.png'),
+              Semantics(image: true, label: 'পরিচয়পত্রের নমুনা', child: Image.asset('assets/images/ic_card.png')),
               Card(
                 clipBehavior: Clip.antiAlias,
                 child:Container(

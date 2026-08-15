@@ -23,6 +23,7 @@ class _RecordsViewState extends BaseStatefulPage<RecordsVM, RecordsView> {
         color: Colors.white, //change your color here
       ),
       leading: IconButton(
+        tooltip: 'পিছনে যান',
         icon: Icon(Icons.arrow_back,color: Colors.white,),
         onPressed: (){
           if(getViewModel().user!=null && getViewModel().user!.redirect!){
@@ -38,7 +39,8 @@ class _RecordsViewState extends BaseStatefulPage<RecordsVM, RecordsView> {
       title: Text(
        'ডাক্তার যাচাই এর তালিকা',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 18,
           fontWeight: FontWeight.w500,
@@ -95,20 +97,8 @@ class _RecordsViewState extends BaseStatefulPage<RecordsVM, RecordsView> {
         Provider.of<UserProvider>(context,listen: false).user);
   }
 
-  showSnackBar(String message, bool isError ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   void toPwdFormIntro(PwdData pwdData) {

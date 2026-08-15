@@ -1,4 +1,12 @@
-enum AppTheme { primary }
+enum AppTheme {
+  primary,
+
+  /// Maximum-contrast variant for users with low vision.
+  ///
+  /// Raises text and border contrast well past the 4.5:1 minimum and thickens
+  /// input borders, for people who can read the app only with strong contrast.
+  highContrast,
+}
 
 class Constants{
   Constants._();

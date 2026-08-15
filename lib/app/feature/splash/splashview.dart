@@ -53,7 +53,7 @@ class _SplashViewState extends BaseStatefulPage<SplashVM, SplashView> {
                     child: Container(
                       height: 60,
                       width: 60,
-                      child: Image.asset('assets/images/ic_gov_cricle.png',height: 60,width: 60,)
+                      child: Semantics(image: true, label: 'লোগো - বাংলাদেশ সরকার', child: Image.asset('assets/images/ic_gov_cricle.png',height: 60,width: 60,))
                     ),
                   ),
                   SizedBox(width: 10),
@@ -61,9 +61,9 @@ class _SplashViewState extends BaseStatefulPage<SplashVM, SplashView> {
                       enabled: true,
                       rotationDisabled: Rotation.degrees(z: 0),
                       rotationEnabled: Rotation.degrees(z: 90),
-                      child:  Image.asset('assets/images/logo_diss.png',height: 60,width: 60,)
+                      child:  Semantics(image: true, label: 'লোগো - প্রতিবন্ধী শনাক্তকরণ কর্মসূচি', child: Image.asset('assets/images/logo_diss.png',height: 60,width: 60,))
                   ),*/
-                  Image.asset('assets/images/logo_diss.png',height: 60,width: 60,),
+                  Semantics(image: true, label: 'লোগো - প্রতিবন্ধী শনাক্তকরণ কর্মসূচি', child: Image.asset('assets/images/logo_diss.png',height: 60,width: 60,)),
                   SizedBox(width: 10),
                   ScaleAnimatedWidget.tween(
                     enabled:true,
@@ -74,7 +74,7 @@ class _SplashViewState extends BaseStatefulPage<SplashVM, SplashView> {
                     child: Container(
                         height: 60,
                         width: 60,
-                        child: Image.asset('assets/images/logo_social.png',height: 60,width: 60,)
+                        child: Semantics(image: true, label: 'লোগো - সমাজসেবা অধিদফতর', child: Image.asset('assets/images/logo_social.png',height: 60,width: 60,))
                     ),
                   ),
               ],),
@@ -104,7 +104,7 @@ class _SplashViewState extends BaseStatefulPage<SplashVM, SplashView> {
                 duration: Duration(milliseconds: 1500),
                 shakeAngle: Rotation.deg(z: 40),
                 curve: Curves.linear,
-                child: Image.asset('assets/images/dis_image.png',height: 117,width: 100,),
+                child: Semantics(image: true, label: 'প্রতিবন্ধিতা তথ্য সিস্টেম', child: Image.asset('assets/images/dis_image.png',height: 117,width: 100,)),
               ),
             ],
           ),

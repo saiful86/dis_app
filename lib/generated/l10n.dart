@@ -18,8 +18,10 @@ class S {
   static S? _current;
 
   static S get current {
-    assert(_current != null,
-        'No instance of S was loaded. Try to initialize the S delegate before accessing S.current.');
+    assert(
+      _current != null,
+      'No instance of S was loaded. Try to initialize the S delegate before accessing S.current.',
+    );
     return _current!;
   }
 
@@ -41,8 +43,10 @@ class S {
 
   static S of(BuildContext context) {
     final instance = S.maybeOf(context);
-    assert(instance != null,
-        'No instance of S present in the widget tree. Did you add S.delegate in localizationsDelegates?');
+    assert(
+      instance != null,
+      'No instance of S present in the widget tree. Did you add S.delegate in localizationsDelegates?',
+    );
     return instance!;
   }
 
@@ -52,12 +56,7 @@ class S {
 
   /// `DIS Mobile`
   String get appName {
-    return Intl.message(
-      'DIS Mobile',
-      name: 'appName',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('DIS Mobile', name: 'appName', desc: '', args: []);
   }
 
   /// `সূচনা অংশ`
@@ -72,62 +71,32 @@ class S {
 
   /// `Next`
   String get nextEn {
-    return Intl.message(
-      'Next',
-      name: 'nextEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Next', name: 'nextEn', desc: '', args: []);
   }
 
   /// `পরবর্তী`
   String get nextBl {
-    return Intl.message(
-      'পরবর্তী',
-      name: 'nextBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('পরবর্তী', name: 'nextBl', desc: '', args: []);
   }
 
   /// `1 / 4`
   String get oneOfFour {
-    return Intl.message(
-      '1 / 4',
-      name: 'oneOfFour',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('1 / 4', name: 'oneOfFour', desc: '', args: []);
   }
 
   /// `2 / 4`
   String get twoOfFour {
-    return Intl.message(
-      '2 / 4',
-      name: 'twoOfFour',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('2 / 4', name: 'twoOfFour', desc: '', args: []);
   }
 
   /// `3 / 4`
   String get threeOfFour {
-    return Intl.message(
-      '3 / 4',
-      name: 'threeOfFour',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('3 / 4', name: 'threeOfFour', desc: '', args: []);
   }
 
   /// `4 / 4`
   String get fourOfFour {
-    return Intl.message(
-      '4 / 4',
-      name: 'fourOfFour',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('4 / 4', name: 'fourOfFour', desc: '', args: []);
   }
 
   /// `Name of the PWD : In English (Capital Letter)`
@@ -362,42 +331,22 @@ class S {
 
   /// `Age`
   String get ageEn {
-    return Intl.message(
-      'Age',
-      name: 'ageEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Age', name: 'ageEn', desc: '', args: []);
   }
 
   /// `বয়স`
   String get ageBl {
-    return Intl.message(
-      'বয়স',
-      name: 'ageBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('বয়স', name: 'ageBl', desc: '', args: []);
   }
 
   /// `Birthplace`
   String get birthplaceEn {
-    return Intl.message(
-      'Birthplace',
-      name: 'birthplaceEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Birthplace', name: 'birthplaceEn', desc: '', args: []);
   }
 
   /// `জন্মস্থান`
   String get birthplaceBl {
-    return Intl.message(
-      'জন্মস্থান',
-      name: 'birthplaceBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('জন্মস্থান', name: 'birthplaceBl', desc: '', args: []);
   }
 
   /// `2. No. of family members`
@@ -422,42 +371,22 @@ class S {
 
   /// `Male`
   String get maleEn {
-    return Intl.message(
-      'Male',
-      name: 'maleEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Male', name: 'maleEn', desc: '', args: []);
   }
 
   /// `পুরুষ`
   String get maleBl {
-    return Intl.message(
-      'পুরুষ',
-      name: 'maleBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('পুরুষ', name: 'maleBl', desc: '', args: []);
   }
 
   /// `Female`
   String get femaleEn {
-    return Intl.message(
-      'Female',
-      name: 'femaleEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Female', name: 'femaleEn', desc: '', args: []);
   }
 
   /// `মহিলা`
   String get femaleBl {
-    return Intl.message(
-      'মহিলা',
-      name: 'femaleBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('মহিলা', name: 'femaleBl', desc: '', args: []);
   }
 
   /// `ThirdGender`
@@ -472,32 +401,17 @@ class S {
 
   /// `হিজড়া`
   String get thirdGenderBl {
-    return Intl.message(
-      'হিজড়া',
-      name: 'thirdGenderBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('হিজড়া', name: 'thirdGenderBl', desc: '', args: []);
   }
 
   /// `Total`
   String get totalEn {
-    return Intl.message(
-      'Total',
-      name: 'totalEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Total', name: 'totalEn', desc: '', args: []);
   }
 
   /// `মোট`
   String get totalBl {
-    return Intl.message(
-      'মোট',
-      name: 'totalBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('মোট', name: 'totalBl', desc: '', args: []);
   }
 
   /// `National ID No of PWD/'s.`
@@ -512,12 +426,7 @@ class S {
 
   /// `অথবা`
   String get orBl {
-    return Intl.message(
-      'অথবা',
-      name: 'orBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('অথবা', name: 'orBl', desc: '', args: []);
   }
 
   /// `Birth Registration No of PWD/'s. (if any)`
@@ -552,42 +461,22 @@ class S {
 
   /// `Division`
   String get perDivisionEn {
-    return Intl.message(
-      'Division',
-      name: 'perDivisionEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Division', name: 'perDivisionEn', desc: '', args: []);
   }
 
   /// `বিভাগ`
   String get perDivisionBl {
-    return Intl.message(
-      'বিভাগ',
-      name: 'perDivisionBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('বিভাগ', name: 'perDivisionBl', desc: '', args: []);
   }
 
   /// `District`
   String get perDistrictEn {
-    return Intl.message(
-      'District',
-      name: 'perDistrictEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('District', name: 'perDistrictEn', desc: '', args: []);
   }
 
   /// `জেলা`
   String get perDistrictBL {
-    return Intl.message(
-      'জেলা',
-      name: 'perDistrictBL',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('জেলা', name: 'perDistrictBL', desc: '', args: []);
   }
 
   /// `Type (City corp/Upazila/Municipality) `
@@ -652,22 +541,12 @@ class S {
 
   /// `Ward`
   String get perWardEn {
-    return Intl.message(
-      'Ward',
-      name: 'perWardEn',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Ward', name: 'perWardEn', desc: '', args: []);
   }
 
   /// `ওয়ার্ড`
   String get perWardBl {
-    return Intl.message(
-      'ওয়ার্ড',
-      name: 'perWardBl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('ওয়ার্ড', name: 'perWardBl', desc: '', args: []);
   }
 
   /// `House/Road No. & Name/Village`
@@ -742,12 +621,7 @@ class S {
 
   /// `সেকশন-১`
   String get section1Bl {
-    return Intl.message(
-      'সেকশন-১',
-      name: 'section1Bl',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('সেকশন-১', name: 'section1Bl', desc: '', args: []);
   }
 
   /// `Enter the Block Number`
@@ -772,22 +646,12 @@ class S {
 
   /// `Province:`
   String get province {
-    return Intl.message(
-      'Province:',
-      name: 'province',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Province:', name: 'province', desc: '', args: []);
   }
 
   /// `Retry`
   String get retry {
-    return Intl.message(
-      'Retry',
-      name: 'retry',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Retry', name: 'retry', desc: '', args: []);
   }
 
   /// `Ktp address is required`
@@ -842,22 +706,12 @@ class S {
 
   /// `Review Data`
   String get reviewData {
-    return Intl.message(
-      'Review Data',
-      name: 'reviewData',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Review Data', name: 'reviewData', desc: '', args: []);
   }
 
   /// `Finish`
   String get finish {
-    return Intl.message(
-      'Finish',
-      name: 'finish',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Finish', name: 'finish', desc: '', args: []);
   }
 }
 
@@ -867,6 +721,7 @@ class AppLocalizationDelegate extends LocalizationsDelegate<S> {
   List<Locale> get supportedLocales {
     return const <Locale>[
       Locale.fromSubtags(languageCode: 'en'),
+      Locale.fromSubtags(languageCode: 'bn'),
     ];
   }
 

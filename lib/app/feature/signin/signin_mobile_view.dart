@@ -69,11 +69,11 @@ class SignInMobileView extends BasePageViewWidget<SignInVM>{
                     children: [
                       Container(
                           color: Colors.blue,
-                          child: Semantics(label: 'লোগো - প্রতিবন্ধী শনাক্তকরণ কর্মসূচি',child: Image.asset('assets/images/logo_diss.png',height: 55,width: 55,))),
+                          child: Semantics(image: true, label: 'লোগো - প্রতিবন্ধী শনাক্তকরণ কর্মসূচি', child: Image.asset('assets/images/logo_diss.png',height: 55,width: 55,))),
                       SizedBox(width: 8.0,),
-                      Semantics(label: 'লোগো - বাংলাদেশ সরকার', child: Image.asset('assets/images/ic_gov_cricle.png', height: 55,width: 55,)),
+                      Semantics(image: true, label: 'লোগো - বাংলাদেশ সরকার', child: Image.asset('assets/images/ic_gov_cricle.png', height: 55,width: 55,)),
                       SizedBox(width: 8.0,),
-                      Semantics(label: 'লোগো - সমাজ সেবা অধিদপ্তর ', child: Image.asset('assets/images/logo_social.png',height: 55,width: 55,)),
+                      Semantics(image: true, label: 'লোগো - সমাজ সেবা অধিদপ্তর', child: Image.asset('assets/images/logo_social.png',height: 55,width: 55,)),
                     ],
                   ),
                   SizedBox(
@@ -155,8 +155,9 @@ class SignInMobileView extends BasePageViewWidget<SignInVM>{
                             suffixIcon: Padding(
                               padding: const EdgeInsets.only(right: 12.0),
                               child: IconButton(
+                                tooltip: 'লুকান',
                                 onPressed: ()=> model.visiblePassword = !model.visiblePassword,
-                                icon: Semantics( label: 'Password Visible Button Icon',child: Icon (model.visiblePassword?Icons.visibility_off_outlined:Icons.remove_red_eye_outlined,color: Colors.black45)),
+                                icon: ExcludeSemantics(child: Icon (model.visiblePassword?Icons.visibility_off_outlined:Icons.remove_red_eye_outlined,color: Colors.black45)),
                               ),
                             ),
                             labelStyle: TextStyle(

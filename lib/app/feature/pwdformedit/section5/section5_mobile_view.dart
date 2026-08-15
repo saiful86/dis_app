@@ -204,6 +204,8 @@ class EditFormSection5MobileView extends BasePageViewWidget<EditFormSection5VM> 
                               child: Container(
                                 color: Colors.white,
                                 child: AppTextField(
+                                                                    // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Data Entry Operator Name, English',
                                   viewModel: model,
                                   controller: model.nameOfDataEntryOperatorEng,
                                   labelText: '',
@@ -242,6 +244,8 @@ class EditFormSection5MobileView extends BasePageViewWidget<EditFormSection5VM> 
                               child: Container(
                                 color: Colors.white,
                                 child: AppTextField(
+                                                                    // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Data Entry Operator Name, Bengali',
                                   viewModel: model,
                                   controller: model.nameOfDataEntryOperatorBng,
                                   labelText: '',

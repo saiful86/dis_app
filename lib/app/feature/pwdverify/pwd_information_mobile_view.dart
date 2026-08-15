@@ -60,9 +60,7 @@ class PwdInformationMobileView extends BasePageViewWidget<PwdInformationVM> {
                               ),
                             ),
                           ),
-                          Semantics(
-                            label: 'Mandatory Field',
-                            child: RichText(
+                          ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                               text: ' *',
                               style: TextStyle(color: Colors.red, fontSize: 16.0),
@@ -105,9 +103,7 @@ class PwdInformationMobileView extends BasePageViewWidget<PwdInformationVM> {
                               ),
                             ),
                           ),
-                          Semantics(
-                            label: 'Mandatory Field',
-                            child: RichText(
+                          ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                   text: ' *',
                                   style: TextStyle(color: Colors.red, fontSize: 16.0),

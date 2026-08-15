@@ -71,6 +71,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInEn,
                           viewModel: model,
                           //controller: model.nameOfPWDEng,
                           labelText: '${model.pwdData.nameEng}',
@@ -111,6 +112,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInBl,
                           viewModel: model,
                          // controller: model.nameOfPWDBng,
                           labelText: '${model.pwdData.nameBng}',
@@ -139,6 +141,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInEn,
                           viewModel: model,
                           //controller: model.nationalityEng,
                           labelText: model.pwdData.nationalityEng!=null?'${model.pwdData.nationalityEng}':'',
@@ -166,6 +169,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInBl,
                           viewModel: model,
                           //controller: model.nationalityBng,
                           labelText: '${model.pwdData.nationalityBng}',
@@ -332,6 +336,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).motherNameInEn,
                           viewModel: model,
                           //controller: model.motherNameEng,
                           labelText: '${model.pwdData.mothersNameEng}',
@@ -371,6 +376,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).motherNameInBl,
                           viewModel: model,
                           //controller: model.motherNameBng,
                           labelText: '${model.pwdData.mothersNameBng}',
@@ -411,6 +417,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInEn,
                           viewModel: model,
                           //controller: model.fatherNameEng,
                           labelText: '${model.pwdData.fathersNameEng}',
@@ -450,6 +457,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInBl,
                           viewModel: model,
                           //controller: model.fatherNameBng,
                           labelText: '${model.pwdData.fathersNameBng}',
@@ -479,6 +487,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInEn,
                           viewModel: model,
                           //controller: model.spouseNameEng,
                           labelText: '${model.pwdData.spouseNameEng}',
@@ -506,6 +515,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInBl,
                           viewModel: model,
                           //controller: model.spouseNameBng,
                           labelText: '${model.pwdData.spouseNameBng}',
@@ -535,6 +545,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInEn,
                           viewModel: model,
                           //controller: model.guardianNameEng,
                           labelText: '${model.pwdData.guardianNameEng}',
@@ -562,6 +573,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInBl,
                           viewModel: model,
                           //controller: model.guardianNameBng,
                           labelText: '${model.pwdData.guardianNameBng}',
@@ -591,6 +603,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInEn,
                           viewModel: model,
                           //controller: model.informerNameEng,
                           labelText: '${model.pwdData.providerNameEng}',
@@ -618,6 +631,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInBl,
                           viewModel: model,
                           //controller: model.informerNameBng,
                           labelText: '${model.pwdData.providerNameBng}',
@@ -647,6 +661,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationInEn,
                           viewModel: model,
                           //controller: model.relationEng,
                           labelText: '${model.pwdData.providerRelationEng}',
@@ -674,6 +689,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationBl,
                           viewModel: model,
                           //controller: model.relationBng,
                           labelText: '${model.pwdData.providerRelationBng}',
@@ -703,6 +719,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianMobileNo,
                           viewModel: model,
                           //controller: model.mobileNo,
                           labelText: '${model.pwdData.guardianInfoMobile}',
@@ -732,6 +749,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).emailAddress,
                           viewModel: model,
                           //controller: model.emailAddress,
                           labelText: '${model.pwdData.guardianinfoemail}',
@@ -800,6 +818,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           ),
                           child: IgnorePointer(
                             child: AppTextField(
+                              semanticLabel: S.of(context).dateOfBirth,
                               viewModel: model,
                               readOnly: true,
                               //controller: model.dateOfBirth,
@@ -809,6 +828,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                               width: double.infinity,
                               autofocus: false,
                               suffixIcon:  IconButton(
+                                tooltip: 'তারিখ নির্বাচন করুন',
                                 onPressed: () => print('date'),
                                 icon: Icon(Icons.date_range),
                               ),
@@ -835,6 +855,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageEn,
                           viewModel: model,
                           //controller: model.ageEng,
                           labelText: '${model.pwdData.ageEng}',
@@ -862,6 +883,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageBl,
                           viewModel: model,
                           //controller: model.ageBng,
                           labelText: '${model.pwdData.ageBng}',
@@ -973,6 +995,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleEn,
                           viewModel: model,
                           //controller: model.familyMemberMaleEng,
                           labelText: '${model.pwdData.familyMemberMaleEng}',
@@ -1000,6 +1023,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleBl,
                           viewModel: model,
                           //controller: model.familyMemberMaleBng,
                           labelText: '${model.pwdData.familyMemberMaleBng}',
@@ -1028,6 +1052,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleEn,
                           viewModel: model,
                           //controller: model.familyMemberFemaleEng,
                           labelText: '${model.pwdData.familyMemberFemaleEng}',
@@ -1055,6 +1080,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleBl,
                           viewModel: model,
                           //controller: model.familyMemberFemaleBng,
                           labelText: '${model.pwdData.familyMemberFemaleBng}',
@@ -1083,6 +1109,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderEn,
                           viewModel: model,
                           //controller: model.familyMemberThirdGenderEng,
                           labelText: model.pwdData.familyMemberThirdGenderEng!=null?'${model.pwdData.familyMemberThirdGenderEng}':'',
@@ -1110,6 +1137,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderBl,
                           viewModel: model,
                          // controller: model.familyMemberThirdGenderBng,
                           labelText: model.pwdData.familyMemberThirdGenderBng!=null?'${model.pwdData.familyMemberThirdGenderBng}':'',
@@ -1139,6 +1167,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalEn,
                           viewModel: model,
                           //controller: model.familyMemberTotalEng,
                           labelText: '${model.pwdData.totalFamilyMemberEng}',
@@ -1166,6 +1195,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalBl,
                           viewModel: model,
                           //controller: model.familyMemberTotalBng,
                           labelText: '${model.pwdData.totalFamilyMemberBng}',
@@ -1194,6 +1224,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalId,
                           viewModel: model,
                           //controller: model.nationalIdNo,
                           labelText: '${model.pwdData.nID}',
@@ -1233,6 +1264,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).birthRegistrationNo,
                           viewModel: model,
                           //controller: model.birthRegistrationNo,
                           labelText: '${model.pwdData.bRIS}',
@@ -1918,6 +1950,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'বর্তমান ঠিকানা, ' + S.of(context).perHouseEn,
                           viewModel: model,
                           //controller: model.preHouseNoEng,
                           labelText: '${model.pwdData.presAddrHouseEng}',
@@ -1945,6 +1978,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'বর্তমান ঠিকানা, ' + S.of(context).perHouseBl,
                           viewModel: model,
                           //controller: model.preHouseNoBng,
                           labelText: '${model.pwdData.presAddrHouseBng}',
@@ -2664,6 +2698,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'স্থায়ী ঠিকানা, ' + S.of(context).perHouseEn,
                           viewModel: model,
                           // controller: model.perHouseNoEng,
                           labelText: '${model.pwdData.permAddrHouseEng}',
@@ -2691,6 +2726,7 @@ class RecomFormIntroMobileView extends BasePageViewWidget<RecomFormIntroVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'স্থায়ী ঠিকানা, ' + S.of(context).perHouseBl,
                           viewModel: model,
                           //controller: model.perHouseNoBng,
                           labelText: '${model.pwdData.permAddrHouseBng}',

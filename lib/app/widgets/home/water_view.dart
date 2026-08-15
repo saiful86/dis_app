@@ -177,8 +177,8 @@ class _WaterViewState extends State<WaterView> with TickerProviderStateMixin {
                                         SizedBox(
                                           width: 24,
                                           height: 24,
-                                          child: Image.asset(
-                                              'assets/fitness_app/bell.png'),
+                                          child: ExcludeSemantics(child: Image.asset(
+                                              'assets/fitness_app/bell.png')),
                                         ),
                                         Flexible(
                                           child: Text(

@@ -59,9 +59,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                               fontSize: 14,
                             ),
                           ),
-                          Semantics(
-                            label: 'Mandatory Field',
-                            child: RichText(
+                          ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                               text: ' *',
                               style: TextStyle(color: Colors.red, fontSize: 16.0),
@@ -74,6 +72,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInEn,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.nameOfPWDEng,
                           labelText: '',
@@ -106,9 +106,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -123,6 +121,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInBl,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.nameOfPWDBng,
                           labelText: '',
@@ -150,6 +150,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInEn,
                           viewModel: model,
                           controller: model.nationalityEng,
                           labelText: '',
@@ -177,6 +178,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInBl,
                           viewModel: model,
                           controller: model.nationalityBng,
                           labelText: '',
@@ -201,9 +203,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -273,9 +273,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -347,9 +345,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -364,6 +360,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                            semanticLabel: S.of(context).motherNameInEn,
+                            isRequired: true,
                             viewModel: model,
                             controller: model.motherNameEng,
                             labelText: '',
@@ -401,9 +399,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -418,6 +414,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).motherNameInBl,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.motherNameBng,
                           labelText: '',
@@ -442,9 +440,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -459,6 +455,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInEn,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.fatherNameEng,
                           labelText: '',
@@ -483,9 +481,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -500,6 +496,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInBl,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.fatherNameBng,
                           labelText: '',
@@ -528,6 +526,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInEn,
                           viewModel: model,
                           controller: model.spouseNameEng,
                           labelText: '',
@@ -556,6 +555,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInBl,
                           viewModel: model,
                           controller: model.spouseNameBng,
                           labelText: '',
@@ -585,6 +585,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInEn,
                           viewModel: model,
                           controller: model.guardianNameEng,
                           labelText: '',
@@ -613,6 +614,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInBl,
                           viewModel: model,
                           controller: model.guardianNameBng,
                           labelText: '',
@@ -642,6 +644,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInEn,
                           viewModel: model,
                           controller: model.informerNameEng,
                           labelText: '',
@@ -670,6 +673,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInBl,
                           viewModel: model,
                           controller: model.informerNameBng,
                           labelText: '',
@@ -699,6 +703,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationInEn,
                           viewModel: model,
                           controller: model.relationEng,
                           labelText: '',
@@ -727,6 +732,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationBl,
                           viewModel: model,
                           controller: model.relationBng,
                           labelText: '',
@@ -752,9 +758,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -769,6 +773,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianMobileNo,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.mobileNo,
                           labelText: '',
@@ -797,6 +803,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).emailAddress,
                           viewModel: model,
                           controller: model.emailAddress,
                           labelText: '',
@@ -849,9 +856,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -882,6 +887,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           ),
                           child: IgnorePointer(
                             child: AppTextField(
+                              semanticLabel: S.of(context).dateOfBirth,
+                              isRequired: true,
                               viewModel: model,
                               readOnly: true,
                               controller: model.dateOfBirth,
@@ -913,6 +920,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageEn,
                           viewModel: model,
                           controller: model.ageEng,
                           labelText: '',
@@ -940,6 +948,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageBl,
                           viewModel: model,
                           controller: model.ageBng,
                           labelText: '',
@@ -1032,9 +1041,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1057,9 +1064,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1088,6 +1093,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleEn,
                           viewModel: model,
                           controller: model.familyMemberMaleEng,
                           labelText: '',
@@ -1114,6 +1120,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleBl,
                           viewModel: model,
                           controller: model.familyMemberMaleBng,
                           labelText: '',
@@ -1143,6 +1150,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleEn,
                           viewModel: model,
                           controller: model.familyMemberFemaleEng,
                           labelText: '',
@@ -1169,6 +1177,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleBl,
                           viewModel: model,
                           controller: model.familyMemberFemaleBng,
                           labelText: '',
@@ -1198,6 +1207,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderEn,
                           viewModel: model,
                           controller: model.familyMemberThirdGenderEng,
                           labelText: '',
@@ -1224,6 +1234,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderBl,
                           viewModel: model,
                           controller: model.familyMemberThirdGenderBng,
                           labelText: '',
@@ -1252,6 +1263,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalEn,
                           viewModel: model,
                           controller: model.familyMemberTotalEng,
                           labelText: '',
@@ -1279,6 +1291,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalBl,
                           viewModel: model,
                           controller: model.familyMemberTotalBng,
                           labelText: '',
@@ -1308,9 +1321,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                         fontStyle: FontStyle.normal,
                                         fontSize: 14,
                                       )),
-                                  Semantics(
-                                    label: 'Mandatory Field',
-                                    child: RichText(
+                                  ExcludeSemantics(child: RichText(
                                         text: TextSpan(
                                           text: ' *',
                                           style:
@@ -1330,6 +1341,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                 top: 05,
                               ),
                               child: AppTextField(
+                                semanticLabel: S.of(context).nationalId,
+                                isRequired: true,
                                 viewModel: model,
                                 controller: model.nationalIdNo,
                                 labelText: '',
@@ -1378,9 +1391,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                         fontStyle: FontStyle.normal,
                                         fontSize: 14,
                                       )),
-                                  Semantics(
-                                    label: 'Mandatory Field',
-                                    child: RichText(
+                                  ExcludeSemantics(child: RichText(
                                         text: TextSpan(
                                           text: ' *',
                                           style:
@@ -1400,6 +1411,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                 top: 05,
                               ),
                               child: AppTextField(
+                                semanticLabel: S.of(context).birthRegistrationNo,
+                                isRequired: true,
                                 viewModel: model,
                                 controller: model.birthRegistrationNo,
                                 labelText: '',
@@ -1456,9 +1469,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1533,9 +1544,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1610,9 +1619,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1697,9 +1704,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1784,9 +1789,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1869,9 +1872,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -1955,9 +1956,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -2051,9 +2050,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                     text: ' *',
                                     style:
@@ -2149,9 +2146,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePreAd != null
                                     ? (model.selectedMCUDataTypePreAd!.itemCode ==
@@ -2238,9 +2233,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePreAd != null
                                     ? (model.selectedMCUDataTypePreAd!.itemCode ==
@@ -2329,9 +2322,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePreAd != null
                                     ? (model.selectedMCUDataTypePreAd!.itemCode ==
@@ -2411,9 +2402,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePreAd != null
                                     ? (model.selectedMCUDataTypePreAd!.itemCode ==
@@ -2495,9 +2484,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -2512,6 +2499,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseEn,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.preHouseNoEng,
                           labelText: '',
@@ -2534,9 +2523,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -2551,6 +2538,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseBl,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.preHouseNoBng,
                           labelText: '',
@@ -2650,9 +2639,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -2728,9 +2715,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -2806,9 +2791,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -2888,9 +2871,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -2971,9 +2952,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -3056,9 +3035,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -3140,9 +3117,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -3232,9 +3207,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -3327,9 +3300,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePerAd != null
                                     ? (model.selectedMCUDataTypePerAd!.itemCode ==
@@ -3415,9 +3386,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePerAd != null
                                     ? (model.selectedMCUDataTypePerAd!.itemCode ==
@@ -3505,9 +3474,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePerAd != null
                                     ? (model.selectedMCUDataTypePerAd!.itemCode ==
@@ -3586,9 +3553,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: model.selectedMCUDataTypePerAd != null
                                     ? (model.selectedMCUDataTypePerAd!.itemCode ==
@@ -3668,9 +3633,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -3685,6 +3648,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseEn,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.perHouseNoEng,
                           labelText: '',
@@ -3707,9 +3672,7 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                                   fontStyle: FontStyle.normal,
                                   fontSize: 14,
                                 )),
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                   text: TextSpan(
                                 text: ' *',
                                 style:
@@ -3724,6 +3687,8 @@ class IntroMobileView extends BasePageViewWidget<IntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseBl,
+                          isRequired: true,
                           viewModel: model,
                           controller: model.perHouseNoBng,
                           labelText: '',

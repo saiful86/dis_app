@@ -14,12 +14,16 @@ import '../../../../data/model/area_data.dart';
 import 'introdata_mobile_view.dart';
 import 'introdata_vm.dart';
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class IntroDataView extends BasePage<IntroDataVM> {
   @override
   _IntroDataViewState createState() => _IntroDataViewState();
 }
 
 class _IntroDataViewState extends BaseStatefulPage<IntroDataVM, IntroDataView> {
+  @override
+  FormStep get formStep => const FormStep(1, 4);
+
   @override
   PreferredSizeWidget buildAppbar() {
     return AppBar(
@@ -29,10 +33,9 @@ class _IntroDataViewState extends BaseStatefulPage<IntroDataVM, IntroDataView> {
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 24,
-          icon: Semantics(
-            label: 'Next Button',
-            child: Icon(
+          icon: ExcludeSemantics(child: Icon(
               Icons.arrow_forward,
               color: Colors.white,
             ),
@@ -46,7 +49,8 @@ class _IntroDataViewState extends BaseStatefulPage<IntroDataVM, IntroDataView> {
       title: Text(
         S.of(context).introPartLabel,
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -124,20 +128,8 @@ class _IntroDataViewState extends BaseStatefulPage<IntroDataVM, IntroDataView> {
     return IntroDataVM(Provider.of(context),Provider.of(context));
   }
 
-  showSnackBar(String message, bool isError ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   showAlertDialog(String message) {

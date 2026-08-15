@@ -13,6 +13,7 @@ import 'package:provider/provider.dart';
 import 'section5data_vm.dart';
 import 'dart:io';
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class EditFormSection5View extends BasePage<EditFormSection5VM> {
 
   @override
@@ -23,6 +24,11 @@ class EditFormSection5View extends BasePage<EditFormSection5VM> {
 class _EditFormSection5ViewState extends BaseStatefulPage<EditFormSection5VM, EditFormSection5View> {
 
   @override
+
+  FormStep get formStep => const FormStep(6, 6);
+
+
+  @override
   PreferredSizeWidget buildAppbar() {
 
     return AppBar(
@@ -30,6 +36,7 @@ class _EditFormSection5ViewState extends BaseStatefulPage<EditFormSection5VM, Ed
         color: Colors.white, //change your color here
       ),
       leading: new IconButton(
+        tooltip: 'পিছনে যান',
         iconSize: 22,
         icon: new Icon(Icons.arrow_back),
         onPressed: () => Navigator.of(context).pop(),
@@ -37,6 +44,7 @@ class _EditFormSection5ViewState extends BaseStatefulPage<EditFormSection5VM, Ed
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'বন্ধ করুন',
           iconSize: 22,
           icon: Icon(Icons.close),
           onPressed: () {
@@ -48,7 +56,8 @@ class _EditFormSection5ViewState extends BaseStatefulPage<EditFormSection5VM, Ed
       title: Text(
         'সেকশন-৫',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -217,19 +226,7 @@ class _EditFormSection5ViewState extends BaseStatefulPage<EditFormSection5VM, Ed
   }
 
   showSnackBar(String message, bool isSuccess) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
   @override

@@ -188,7 +188,7 @@ class _BottomBarViewState extends State<BottomBarView>
                             curve: Curves.fastOutSlowIn)),
                     child: Material(
                       color: Colors.transparent,
-                      child: Semantics( label:'লোগো - সমাজ সেবা অধিদপ্তর', child: Image.asset('assets/images/dss.png')),
+                      child: Semantics(image: true, label: 'লোগো - সমাজ সেবা অধিদপ্তর', child: Image.asset('assets/images/dss.png')),
                     ),
                   ),
                 ),

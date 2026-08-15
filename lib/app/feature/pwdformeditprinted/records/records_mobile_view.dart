@@ -60,6 +60,7 @@ class PrintedEditRecordsMobileView extends BasePageViewWidget<PrintedEditRecords
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           IconButton(
+                            tooltip: 'পূর্ববর্তী',
                             icon: Icon(Icons.navigate_before_rounded),
                             onPressed:model.startDisplayCount > 1?(){
                               model.previousRecord();
@@ -67,6 +68,7 @@ class PrintedEditRecordsMobileView extends BasePageViewWidget<PrintedEditRecords
                           ),
                           Text('|'),
                           IconButton(
+                            tooltip: 'পরবর্তী',
                             icon: Icon(Icons.navigate_next_rounded),
                             onPressed: model.endDisplayCount < model.totalRecords?(){
                               model.nextRecord();

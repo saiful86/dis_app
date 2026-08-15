@@ -344,6 +344,8 @@ class EditSection2DataMobileView extends BasePageViewWidget<EditSection2DataVM> 
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).threeOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtProfessionEnglish,
                                         labelText: 'Enter English Text',
@@ -362,6 +364,8 @@ class EditSection2DataMobileView extends BasePageViewWidget<EditSection2DataVM> 
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).threeOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtProfessionBangla,
                                         labelText: 'Enter Bangla Text',

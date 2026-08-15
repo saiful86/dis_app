@@ -1,5 +1,10 @@
+import 'package:dis_mobile/app/helpers/accessible_messenger.dart';
 import 'package:dis_mobile/app/helpers/shared_preference.dart';
 import 'package:dis_mobile/app/helpers/static_fields.dart';
+import 'package:dis_mobile/app/main/app_vm.dart';
+// Only AppFonts/AppColors are wanted here; `AppTheme` deliberately keeps
+// resolving to the class in theme/app_theme.dart, not the enum in constants/.
+import 'package:dis_mobile/app/theme/theme.dart' show AppFonts;
 import 'package:dis_mobile/app/provider/user_provider.dart';
 import 'package:dis_mobile/app/routes/route_paths.dart';
 import 'package:dis_mobile/app/theme/app_theme.dart';
@@ -92,11 +97,11 @@ class _HomeDrawerState extends State<HomeDrawer> {
                           child: Image.network(
                               userProvider.user?.photo??'',
                             errorBuilder: (BuildContext context,Object exception, StackTrace? stackTrace) {
-                              return Image.asset(
+                              return Semantics(image: true, label: 'ছবি পাওয়া যায়নি', child: Image.asset(
                                 "assets/images/inviteImage.png",
                                 fit: BoxFit.contain,
                                 width: 80,
-                              ); //Icon(Icons.error);
+                              )); //Icon(Icons.error);
                             },
                           ),
                         ),
@@ -153,6 +158,41 @@ class _HomeDrawerState extends State<HomeDrawer> {
           ),
           Column(
             children: <Widget>[
+              Divider(
+                height: 1,
+                color: AppTheme.grey.withOpacity(0.6),
+              ),
+              // Puts the high-contrast palette in reach of the person who needs
+              // it, instead of requiring someone else to configure the device.
+              Consumer<AppVM>(
+                builder: (context, appVM, _) => SwitchListTile(
+                  value: appVM.isHighContrast,
+                  onChanged: (value) {
+                    appVM.setHighContrast(value);
+                    AccessibleMessenger.announce(
+                      context,
+                      value
+                          ? 'উচ্চ কনট্রাস্ট চালু করা হয়েছে'
+                          : 'উচ্চ কনট্রাস্ট বন্ধ করা হয়েছে',
+                    );
+                  },
+                  secondary: const Icon(Icons.contrast),
+                  title: Text(
+                    'উচ্চ কনট্রাস্ট',
+                    style: AppFonts.style(
+                      fontWeight: FontWeight.w600,
+                      color: AppTheme.darkText,
+                    ),
+                  ),
+                  subtitle: Text(
+                    'লেখা আরও স্পষ্ট করে দেখুন',
+                    style: AppFonts.style(
+                      fontSize: AppFonts.captionSize,
+                      color: AppTheme.darkText,
+                    ),
+                  ),
+                ),
+              ),
               Divider(
                 height: 1,
                 color: AppTheme.grey.withOpacity(0.6),

@@ -27,7 +27,8 @@ class _ReviewDataViewState
       title: Text(
         S.of(context).reviewData,
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 18,
           fontWeight: FontWeight.w500,

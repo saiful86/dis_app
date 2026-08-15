@@ -69,7 +69,7 @@ class _CustomDialogBoxState extends State<CustomDialogBox> {
             radius: Constants.avatarRadius,
             child: ClipRRect(
                 borderRadius: BorderRadius.all(Radius.circular(Constants.avatarRadius)),
-                child: Image.asset("assets/images/logo_diss.png")
+                child: Semantics(image: true, label: 'লোগো - প্রতিবন্ধী শনাক্তকরণ কর্মসূচি', child: Image.asset("assets/images/logo_diss.png"))
             ),
           ),
         ),

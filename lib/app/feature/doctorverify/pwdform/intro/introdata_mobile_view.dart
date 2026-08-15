@@ -71,6 +71,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInEn,
                           viewModel: model,
                           //controller: model.nameOfPWDEng,
                           labelText: '${model.pwdData.nameEng}',
@@ -111,6 +112,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInBl,
                           viewModel: model,
                          // controller: model.nameOfPWDBng,
                           labelText: '${model.pwdData.nameBng}',
@@ -139,6 +141,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInEn,
                           viewModel: model,
                           //controller: model.nationalityEng,
                           labelText: model.pwdData.nationalityEng!=null?'${model.pwdData.nationalityEng}':'',
@@ -166,6 +169,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInBl,
                           viewModel: model,
                           //controller: model.nationalityBng,
                           labelText: '${model.pwdData.nationalityBng}',
@@ -332,6 +336,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).motherNameInEn,
                           viewModel: model,
                           //controller: model.motherNameEng,
                           labelText: '${model.pwdData.mothersNameEng}',
@@ -371,6 +376,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).motherNameInBl,
                           viewModel: model,
                           //controller: model.motherNameBng,
                           labelText: '${model.pwdData.mothersNameBng}',
@@ -411,6 +417,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInEn,
                           viewModel: model,
                           //controller: model.fatherNameEng,
                           labelText: '${model.pwdData.fathersNameEng}',
@@ -450,6 +457,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInBl,
                           viewModel: model,
                           //controller: model.fatherNameBng,
                           labelText: '${model.pwdData.fathersNameBng}',
@@ -479,6 +487,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInEn,
                           viewModel: model,
                           //controller: model.spouseNameEng,
                           labelText: '${model.pwdData.spouseNameEng}',
@@ -506,6 +515,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInBl,
                           viewModel: model,
                           //controller: model.spouseNameBng,
                           labelText: '${model.pwdData.spouseNameBng}',
@@ -536,6 +546,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInEn,
                           viewModel: model,
                           //controller: model.guardianNameEng,
                           labelText: '${model.pwdData.guardianNameEng}',
@@ -563,6 +574,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInBl,
                           viewModel: model,
                           //controller: model.guardianNameBng,
                           labelText: '${model.pwdData.guardianNameBng}',
@@ -593,6 +605,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInEn,
                           viewModel: model,
                           //controller: model.informerNameEng,
                           labelText: '${model.pwdData.providerNameEng}',
@@ -620,6 +633,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInBl,
                           viewModel: model,
                           //controller: model.informerNameBng,
                           labelText: '${model.pwdData.providerNameBng}',
@@ -650,6 +664,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationInEn,
                           viewModel: model,
                           //controller: model.relationEng,
                           labelText: '${model.pwdData.providerRelationEng}',
@@ -677,6 +692,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationBl,
                           viewModel: model,
                           //controller: model.relationBng,
                           labelText: '${model.pwdData.providerRelationBng}',
@@ -707,6 +723,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianMobileNo,
                           viewModel: model,
                           //controller: model.mobileNo,
                           labelText: '${model.pwdData.guardianInfoMobile}',
@@ -737,6 +754,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).emailAddress,
                           viewModel: model,
                           //controller: model.emailAddress,
                           labelText: '${model.pwdData.guardianinfoemail}',
@@ -807,6 +825,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           ),
                           child: IgnorePointer(
                             child: AppTextField(
+                              semanticLabel: S.of(context).dateOfBirth,
                               viewModel: model,
                               readOnly: true,
                               //controller: model.dateOfBirth,
@@ -816,6 +835,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                               width: double.infinity,
                               autofocus: false,
                               suffixIcon:  IconButton(
+                                tooltip: 'তারিখ নির্বাচন করুন',
                                 onPressed: () => print('date'),
                                 icon: Icon(Icons.date_range),
                               ),
@@ -843,6 +863,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageEn,
                           viewModel: model,
                           //controller: model.ageEng,
                           labelText: '${model.pwdData.ageEng}',
@@ -870,6 +891,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageBl,
                           viewModel: model,
                           //controller: model.ageBng,
                           labelText: '${model.pwdData.ageBng}',
@@ -984,6 +1006,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleEn,
                           viewModel: model,
                           //controller: model.familyMemberMaleEng,
                           labelText: '${model.pwdData.familyMemberMaleEng}',
@@ -1011,6 +1034,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleBl,
                           viewModel: model,
                           //controller: model.familyMemberMaleBng,
                           labelText: '${model.pwdData.familyMemberMaleBng}',
@@ -1042,6 +1066,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleEn,
                           viewModel: model,
                           //controller: model.familyMemberFemaleEng,
                           labelText: '${model.pwdData.familyMemberFemaleEng}',
@@ -1069,6 +1094,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleBl,
                           viewModel: model,
                           //controller: model.familyMemberFemaleBng,
                           labelText: '${model.pwdData.familyMemberFemaleBng}',
@@ -1099,6 +1125,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderEn,
                           viewModel: model,
                           //controller: model.familyMemberThirdGenderEng,
                           labelText: model.pwdData.familyMemberThirdGenderEng!=null?'${model.pwdData.familyMemberThirdGenderEng}':'',
@@ -1126,6 +1153,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderBl,
                           viewModel: model,
                          // controller: model.familyMemberThirdGenderBng,
                           labelText: model.pwdData.familyMemberThirdGenderBng!=null?'${model.pwdData.familyMemberThirdGenderBng}':'',
@@ -1157,6 +1185,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalEn,
                           viewModel: model,
                           //controller: model.familyMemberTotalEng,
                           labelText: '${model.pwdData.totalFamilyMemberEng}',
@@ -1184,6 +1213,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalBl,
                           viewModel: model,
                           //controller: model.familyMemberTotalBng,
                           labelText: '${model.pwdData.totalFamilyMemberBng}',
@@ -1214,6 +1244,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalId,
                           viewModel: model,
                           //controller: model.nationalIdNo,
                           labelText: '${model.pwdData.nID}',
@@ -1255,6 +1286,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).birthRegistrationNo,
                           viewModel: model,
                           //controller: model.birthRegistrationNo,
                           labelText: '${model.pwdData.bRIS}',
@@ -1942,6 +1974,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'বর্তমান ঠিকানা, ' + S.of(context).perHouseEn,
                           viewModel: model,
                           //controller: model.preHouseNoEng,
                           labelText: '${model.pwdData.presAddrHouseEng}',
@@ -1969,6 +2002,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'বর্তমান ঠিকানা, ' + S.of(context).perHouseBl,
                           viewModel: model,
                           //controller: model.preHouseNoBng,
                           labelText: '${model.pwdData.presAddrHouseBng}',
@@ -2688,6 +2722,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'স্থায়ী ঠিকানা, ' + S.of(context).perHouseEn,
                           viewModel: model,
                           // controller: model.perHouseNoEng,
                           labelText: '${model.pwdData.permAddrHouseEng}',
@@ -2715,6 +2750,7 @@ class DoctorVerifyFormIntroMobileView extends BasePageViewWidget<DoctorVerifyFor
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: 'স্থায়ী ঠিকানা, ' + S.of(context).perHouseBl,
                           viewModel: model,
                           //controller: model.perHouseNoBng,
                           labelText: '${model.pwdData.permAddrHouseBng}',

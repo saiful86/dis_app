@@ -23,6 +23,7 @@ class _ApprovedRecordsViewState extends BaseStatefulPage<ApprovedRecordsVM, Appr
         color: Colors.white, //change your color here
       ),
       leading: IconButton(
+        tooltip: 'পিছনে যান',
         icon: Icon(Icons.arrow_back,color: Colors.white,),
         onPressed: (){
          // User user = Provider.of<UserProvider>(context,listen: false).user;
@@ -39,7 +40,8 @@ class _ApprovedRecordsViewState extends BaseStatefulPage<ApprovedRecordsVM, Appr
       title: Text(
        'অনুমোদিত রেকর্ড এর তালিকা',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 18,
           fontWeight: FontWeight.w500,
@@ -95,20 +97,8 @@ class _ApprovedRecordsViewState extends BaseStatefulPage<ApprovedRecordsVM, Appr
         Provider.of<UserProvider>(context,listen: false).user);
   }
 
-  showSnackBar(String message, bool isError ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   void toPwdFormIntro(PwdData pwdData) {

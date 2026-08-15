@@ -32,7 +32,8 @@ class _GenerateOtpViewState extends BaseStatefulPage<VerifyOtpVM,VerifyOtpView> 
       title: Text(
         'ওটিপি যাচায়',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 18,
           fontWeight: FontWeight.w500,
@@ -81,19 +82,7 @@ class _GenerateOtpViewState extends BaseStatefulPage<VerifyOtpVM,VerifyOtpView> 
     return VerifyOtpVM(widget.user, Provider.of(context));
   }
 
-  showSnackBar(String message, bool isSuccess ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isSuccess) {
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 }

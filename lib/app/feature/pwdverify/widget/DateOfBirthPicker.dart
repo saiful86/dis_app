@@ -58,9 +58,7 @@ class _DateOfBirthPickerState extends State<DateOfBirthPicker> {
                   fontSize: 14,
                 ),
               ),
-              Semantics(
-                label: 'Mandatory Field',
-                child: RichText(
+              ExcludeSemantics(child: RichText(
                     text: TextSpan(
                       text: ' *',
                       style: TextStyle(color: Colors.red, fontSize: 16.0),
@@ -77,6 +75,7 @@ class _DateOfBirthPickerState extends State<DateOfBirthPicker> {
               hintText: 'dd/MM/yyyy',
               border: OutlineInputBorder(),
               suffixIcon: IconButton(
+                tooltip: 'তারিখ নির্বাচন করুন',
                 icon: Icon(Icons.calendar_today),
                 onPressed: () => _selectDate(context),
               ),

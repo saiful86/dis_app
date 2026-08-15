@@ -11,6 +11,7 @@ import '../../../../provider/user_provider.dart';
 import 'section4_mobile_view.dart';
 import 'section4data_vm.dart';
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class RecomFormSection4View extends BasePage<RecomFormSection4VM> {
 
   final PwdData _pwdData;
@@ -25,6 +26,11 @@ class _RecomFormSection4ViewState
     extends BaseStatefulPage<RecomFormSection4VM, RecomFormSection4View> {
 
   @override
+
+  FormStep get formStep => const FormStep(5, 6);
+
+
+  @override
   PreferredSizeWidget buildAppbar() {
 
     return AppBar(
@@ -32,6 +38,7 @@ class _RecomFormSection4ViewState
         color: Colors.white, //change your color here
       ),
       leading: new IconButton(
+        tooltip: 'পিছনে যান',
         iconSize: 22,
         icon: new Icon(Icons.arrow_back),
         onPressed: () => Navigator.of(context).pop(),
@@ -39,6 +46,7 @@ class _RecomFormSection4ViewState
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 22,
           icon: Icon(Icons.arrow_forward),
           onPressed: () {
@@ -51,7 +59,8 @@ class _RecomFormSection4ViewState
       title: Text(
         'সেকশন-৪',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -103,19 +112,7 @@ class _RecomFormSection4ViewState
   }*/
 
   void showSnackBar(String message, bool isSuccess) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
   @override

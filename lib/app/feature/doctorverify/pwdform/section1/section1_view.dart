@@ -9,6 +9,7 @@ import 'package:provider/provider.dart';
 import 'section1data_vm.dart';
 
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class DoctorVerifyFormSection1View extends BasePage<DoctorVerifyFormSection1VM> {
 
   final PwdData _pwdData;
@@ -23,12 +24,18 @@ class DoctorVerifyFormSection1View extends BasePage<DoctorVerifyFormSection1VM> 
 class _DoctorVerifyFormSection1ViewState extends BaseStatefulPage<DoctorVerifyFormSection1VM, DoctorVerifyFormSection1View> {
 
   @override
+
+  FormStep get formStep => const FormStep(2, 6);
+
+
+  @override
   PreferredSizeWidget buildAppbar() {
     return AppBar(
       iconTheme: IconThemeData(
         color: Colors.white, //change your color here
       ),
       leading: new IconButton(
+        tooltip: 'পিছনে যান',
         iconSize: 22,
         icon: new Icon(Icons.arrow_back),
         onPressed: () => Navigator.of(context).pop(),
@@ -36,6 +43,7 @@ class _DoctorVerifyFormSection1ViewState extends BaseStatefulPage<DoctorVerifyFo
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 22,
           icon: Icon(Icons.arrow_forward),
           onPressed: () {
@@ -47,7 +55,8 @@ class _DoctorVerifyFormSection1ViewState extends BaseStatefulPage<DoctorVerifyFo
       title: Text(
         S.of(context).section1Bl,
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -77,19 +86,7 @@ class _DoctorVerifyFormSection1ViewState extends BaseStatefulPage<DoctorVerifyFo
 
 
   showSnackBar(String message, bool isError) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   @override

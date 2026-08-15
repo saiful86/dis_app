@@ -37,11 +37,11 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                         :Image.network(
                         model.user?.photo??"",
                       errorBuilder: (BuildContext context,Object exception, StackTrace? stackTrace) {
-                        return Image.asset(
+                        return Semantics(image: true, label: 'ছবি পাওয়া যায়নি', child: Image.asset(
                           "assets/images/inviteImage.png",
                           fit: BoxFit.contain,
                           width: 80,
-                        ); //Icon(Icons.error);
+                        )); //Icon(Icons.error);
                       },
                     ),
                   ),
@@ -81,6 +81,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableNameEn?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18),
                         onPressed: (){
                           model.isEditableNameEn=!model.isEditableNameEn;
@@ -88,7 +89,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -124,6 +126,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableNameBn?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18),
                         onPressed: (){
                           model.isEditableNameBn=!model.isEditableNameBn;
@@ -131,7 +134,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -167,6 +171,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableRegistrationEn?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18),
                         onPressed: (){
                           model.isEditableRegistrationEn=!model.isEditableRegistrationEn;
@@ -174,7 +179,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -210,6 +216,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableRegistrationBn?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18),
                         onPressed: (){
                           model.isEditableRegistrationBn=!model.isEditableRegistrationBn;
@@ -217,7 +224,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -252,6 +260,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                      /* suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableDesignation?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18),
                         onPressed: (){
                           //model.isEditableDesignation=!model.isEditableDesignation;
@@ -259,7 +268,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )*/
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -295,6 +305,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                         ),
                       ),*/
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableMobile?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18,),
                         onPressed: (){
                           model.isEditableMobile=!model.isEditableMobile;
@@ -302,7 +313,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -336,6 +348,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableEmail?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18,),
                         onPressed: (){
                           model.isEditableEmail=!model.isEditableEmail;
@@ -343,7 +356,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -379,6 +393,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditablePassword?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18,),
                         onPressed: (){
                           model.isEditablePassword=!model.isEditablePassword;
@@ -386,7 +401,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -421,6 +437,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                         )
                       ),
                       suffixIcon: IconButton(
+                        tooltip: 'বিস্তারিত দেখুন',
                         icon: model.isEditableAddress?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18,),
                         onPressed: (){
                           model.isEditableAddress=!model.isEditableAddress;
@@ -428,7 +445,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -464,6 +482,7 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                           )
                       ),
                     suffixIcon: IconButton(
+                      tooltip: 'বিস্তারিত দেখুন',
                       icon: model.isEditableWebsite?Icon(Icons.visibility,size: 18,):Icon(Icons.edit,size: 18,),
                       onPressed: (){
                         model.isEditableWebsite=!model.isEditableWebsite;
@@ -471,7 +490,8 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                     )
                   ),
                   style: TextStyle(
-                    fontFamily: 'Barlow',
+                    fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
                     color: AppColors.black,
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
@@ -497,11 +517,11 @@ class UserProfileMobileView extends BasePageViewWidget<UserProfileVM> {
                       child:  model.signatureImagePath!=null && model.signatureImagePath.isNotEmpty?Image.file(File(model.signatureImagePath))
                           :Image.network( model.user!.signature!,
                           errorBuilder: (BuildContext context,Object exception, StackTrace? stackTrace) {
-                              return Image.asset(
+                              return Semantics(image: true, label: 'ছবি পাওয়া যায়নি', child: Image.asset(
                               "assets/images/inviteImage.png",
                               fit: BoxFit.contain,
                               width: 80,
-                              ); //Icon(Icons.error);
+                              )); //Icon(Icons.error);
                               },
                          ),
                        // child: model.signatureImagePath == null && model.signatureImagePath.isEmpty? Image.network(model.user?.signature??''):Image.file(File(model.imagePath))

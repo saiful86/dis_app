@@ -71,9 +71,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২০ চোখে দেখতে অসুবিধা হয় কি? (উত্তর ‘না’ হলে ২১ নম্বর প্রশ্ন প্রযোজ্য নয়)',
                                     style: TextStyle(
@@ -214,9 +212,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২২. অন্যদের তুলনায় দিনে বা রাতে দেখতে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -285,9 +281,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২৩. কানে শুনতে অসুবিধা হয় কি? (উত্তর ‘না’ হলে ২৪ নম্বর প্রশ্ন প্রযোজ্য নয়)',
                                     style: TextStyle(
@@ -357,9 +351,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২৪. হিয়ারিং এইড থাকা সত্ত্বেও কানে শুনতে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -497,9 +489,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২৬. শারীরিক পরিচ্ছন্নতা বা পোষাক পরিধানে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -568,9 +558,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২৭. হাঁটা বা হাত ঘোরানোর সময় হাত বা পা’য়ে দুর্বলতা বা জড়তাবোধ হয় কি?',
                                     style: TextStyle(
@@ -639,9 +627,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২৮. সমবয়সী অন্যদের তুলনায় সবকিছু শিখতে বুঝতে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -710,9 +696,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '২৯. অন্যদের তুলনায় বসতে, দাঁড়াতে বা হাঁটতে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -781,9 +765,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩০. অস্তিত্ব নেই এমন কোনো আওয়াজ শুনতে বা কিছু দেখতে পায় কি?',
                                     style: TextStyle(
@@ -852,9 +834,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩১. অমূলক বা অজানা ভয়ের কারণে নিজেকে গুটিয়ে রাখে বা ক্ষিপ্ত হয় কি?',
                                     style: TextStyle(
@@ -923,9 +903,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩২. কথা বুঝতে অসুবিধা বা বিলম্ব হয় কি?',
                                     style: TextStyle(
@@ -994,9 +972,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৩. চেহারা বা শারীরিক গঠন দেখে ভিন্ন রকম মনে হয় কি?',
                                     style: TextStyle(
@@ -1065,9 +1041,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৪. কথায় বা আচরণে মনের ভাব প্রকাশ করতে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -1135,9 +1109,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৫. চোখে চোখে তাকায় কি? (Eye Contact)',
                                     style: TextStyle(
@@ -1206,9 +1178,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৬. একা থাকার প্রবণতা রয়েছে কি?',
                                     style: TextStyle(
@@ -1276,9 +1246,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৭. কোনো খেলনা বা জিনিস নিয়ে কল্পনামূলক খেলা খেলতে অসুবিধা হয় কি?',
                                     style: TextStyle(
@@ -1347,9 +1315,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৮. কোনো কারণ ছাড়াই রেগে যায় বা ধ্বংসাত্মক কাজ করে কি?',
                                     style: TextStyle(
@@ -1418,9 +1384,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৩৯. যেখানে সেখানে প্রস্রাব পায়খানা করে অস্বস্তিকর অবস্থা তৈরি করে কি?',
                                     style: TextStyle(
@@ -1489,9 +1453,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৪০. একই কথা বারবার বলে কি?',
                                     style: TextStyle(
@@ -1559,9 +1521,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৪১. ঘুমের সমস্যা রয়েছে কি?',
                                     style: TextStyle(
@@ -1630,9 +1590,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৪২. নিজেকে বা অন্যকে আঘাত করে কি?',
                                     style: TextStyle(
@@ -1700,9 +1658,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৪৩. একা একা হাসি/ কান্না করে কি?',
                                     style: TextStyle(
@@ -1770,9 +1726,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৪৪. পুনরাবৃত্তিমূলক আচরণ (যেমন অনবরত দুই হাত নাড়ানো, মাথা দোলানো) করে কি?',
                                     style: TextStyle(
@@ -1841,9 +1795,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '৪৫. ফিট বা শক্ত হয়ে যাওয়া বা মৃগী রোগ (Epilepsy) আছে কি?',
                                     style: TextStyle(
@@ -1912,9 +1864,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: 'স্ক্যান করা স্বাক্ষর আপলোড করুন',
                                     style: TextStyle(
@@ -1946,7 +1896,7 @@ class Section3DataMobileView extends BasePageViewWidget<Section3DataVM> {
                                             border: Border.all()
                                         ),
                                         //model.pwdData.viewOnly?
-                                        child: model.imagePath == null ? Image.asset("assets/images/inviteImage.png"):Image.file(File(model.imagePath))
+                                        child: model.imagePath == null ? Semantics(image: true, label: 'ছবি পাওয়া যায়নি', child: Image.asset("assets/images/inviteImage.png")):Image.file(File(model.imagePath))
                                       //Image.network(model.pwdData.photoUrl),
                                     ),
                                     SizedBox(width: 10,),

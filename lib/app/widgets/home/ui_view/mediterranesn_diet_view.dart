@@ -137,8 +137,8 @@ class MediterranesnDietView extends StatelessWidget {
                                                 SizedBox(
                                                   width: 28,
                                                   height: 28,
-                                                  child: Image.asset(
-                                                      "assets/fitness_app/burned.png"),
+                                                  child: ExcludeSemantics(child: Image.asset(
+                                                      "assets/fitness_app/burned.png")),
                                                 ),
                                                 Padding(
                                                   padding:
@@ -236,8 +236,8 @@ class MediterranesnDietView extends StatelessWidget {
                                                 SizedBox(
                                                   width: 28,
                                                   height: 28,
-                                                  child: Image.asset(
-                                                      "assets/fitness_app/eaten.png"),
+                                                  child: ExcludeSemantics(child: Image.asset(
+                                                      "assets/fitness_app/eaten.png")),
                                                 ),
                                                 Padding(
                                                   padding:
@@ -335,8 +335,8 @@ class MediterranesnDietView extends StatelessWidget {
                                                 SizedBox(
                                                   width: 28,
                                                   height: 28,
-                                                  child: Image.asset(
-                                                      "assets/fitness_app/eaten.png"),
+                                                  child: ExcludeSemantics(child: Image.asset(
+                                                      "assets/fitness_app/eaten.png")),
                                                 ),
                                                 Padding(
                                                   padding:

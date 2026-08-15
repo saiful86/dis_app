@@ -44,21 +44,8 @@ class _SignInViewState extends BaseStatefulPage<SignInVM,SignInView> with Ticker
     });
   }
 
-  showSnackBar(String message, bool isError ) {
-
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.gray:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: isError?AppColors.red:AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
 

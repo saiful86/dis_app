@@ -11,6 +11,7 @@ import 'section2_mobile_view.dart';
 import 'section2data_vm.dart';
 
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class Section2DataView extends BasePage<Section2DataVM> {
 
   @override
@@ -20,21 +21,26 @@ class Section2DataView extends BasePage<Section2DataVM> {
 class _Section1DataViewState
     extends BaseStatefulPage<Section2DataVM, Section2DataView> {
   @override
+  FormStep get formStep => const FormStep(3, 4);
+
+  @override
   PreferredSizeWidget buildAppbar() {
     return AppBar(
       iconTheme: IconThemeData(
         color: Colors.white, //change your color here
       ),
       leading: new IconButton(
+        tooltip: 'পিছনে যান',
         iconSize: 22,
-        icon: Semantics(label:'Back Button',child: new Icon(Icons.arrow_back)),
+        icon: ExcludeSemantics(child: new Icon(Icons.arrow_back)),
         onPressed: () => Navigator.of(context).pop(),
       ),
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 22,
-          icon: Semantics(label: 'Next Button',child: Icon(Icons.arrow_forward)),
+          icon: ExcludeSemantics(child: Icon(Icons.arrow_forward)),
           onPressed: () {
             getViewModel().unFocus(context);
             getViewModel().submit(S.of(context));
@@ -45,7 +51,8 @@ class _Section1DataViewState
       title: Text(
         'সেকশন-২ ',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.black,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -74,20 +81,8 @@ class _Section1DataViewState
     });
   }
 
-  showSnackBar(String message, bool isError ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   @override

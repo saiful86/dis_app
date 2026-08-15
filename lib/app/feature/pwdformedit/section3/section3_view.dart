@@ -11,6 +11,7 @@ import 'section3_mobile_view.dart';
 import 'section3data_vm.dart';
 import 'dart:io';
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class EditSection3DataView extends BasePage<EditSection3DataVM> {
 
   @override
@@ -20,6 +21,9 @@ class EditSection3DataView extends BasePage<EditSection3DataVM> {
 class _EditSection3DataViewState
     extends BaseStatefulPage<EditSection3DataVM, EditSection3DataView> {
   @override
+  FormStep get formStep => const FormStep(4, 6);
+
+  @override
   PreferredSizeWidget buildAppbar() {
 
     return AppBar(
@@ -27,6 +31,7 @@ class _EditSection3DataViewState
         color: Colors.white, //change your color here
       ),
       leading: new IconButton(
+        tooltip: 'পিছনে যান',
         iconSize: 22,
         icon: new Icon(Icons.arrow_back),
         onPressed: () => Navigator.of(context).pop(),
@@ -34,6 +39,7 @@ class _EditSection3DataViewState
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 22,
           icon: Icon(Icons.arrow_forward),
           onPressed: () {
@@ -45,7 +51,8 @@ class _EditSection3DataViewState
       title: Text(
         'সেকশন-৩',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -206,19 +213,7 @@ class _EditSection3DataViewState
   }
 
   void showSnackBar(String message, bool isSuccess) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
   @override

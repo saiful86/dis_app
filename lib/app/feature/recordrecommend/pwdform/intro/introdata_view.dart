@@ -7,6 +7,7 @@ import 'package:dis_mobile/generated/l10n.dart';
 import 'introdata_mobile_view.dart';
 import 'introdata_vm.dart';
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class RecomFormIntroView extends BasePage<RecomFormIntroVM> {
 
   final PwdData _pwdData;
@@ -19,6 +20,9 @@ class RecomFormIntroView extends BasePage<RecomFormIntroVM> {
 
 class _RecomFormIntroViewState extends BaseStatefulPage<RecomFormIntroVM, RecomFormIntroView> {
   @override
+  FormStep get formStep => const FormStep(1, 6);
+
+  @override
   PreferredSizeWidget buildAppbar() {
     return AppBar(
       iconTheme: IconThemeData(
@@ -27,6 +31,7 @@ class _RecomFormIntroViewState extends BaseStatefulPage<RecomFormIntroVM, RecomF
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 22,
           icon: Icon(
             Icons.arrow_forward,
@@ -41,7 +46,8 @@ class _RecomFormIntroViewState extends BaseStatefulPage<RecomFormIntroVM, RecomF
       title: Text(
         S.of(context).introPartLabel,
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -86,21 +92,8 @@ class _RecomFormIntroViewState extends BaseStatefulPage<RecomFormIntroVM, RecomF
     return RecomFormIntroVM(widget._pwdData);
   }
 
-  showSnackBar(String message, bool isError ) {
-
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   void toSection1(PwdData pwdData) {

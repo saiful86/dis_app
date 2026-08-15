@@ -363,7 +363,7 @@ class _HomeScreenState extends State<HomeScreen>
                             SizedBox(
                               height: 60,
                               width: 60,
-                              child: Image.asset('assets/images/ic_gov_cricle.png'),
+                              child: Semantics(image: true, label: 'লোগো - বাংলাদেশ সরকার', child: Image.asset('assets/images/ic_gov_cricle.png')),
                             ),
                           ],
                         ),

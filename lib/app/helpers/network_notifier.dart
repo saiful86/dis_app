@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:connectivity_plus/connectivity_plus.dart';
+import 'package:dis_mobile/app/helpers/accessible_messenger.dart';
 import 'package:internet_connection_checker/internet_connection_checker.dart';
 import 'package:flutter/material.dart';
 
@@ -15,13 +16,12 @@ class NetworkNotifier {
     _subscription = _connectivity.onConnectivityChanged.listen((_) async {
       bool hasInternet = await InternetConnectionChecker.instance.hasConnection;
       if (!hasInternet && context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text("No Internet Connection!"),
-            backgroundColor: Colors.red,
-            behavior: SnackBarBehavior.floating,
-            duration: Duration(seconds: 3),
-          ),
+        // Was a silent, English, three-second SnackBar. Losing connectivity
+        // mid-form is exactly the kind of thing a blind user must be told.
+        AccessibleMessenger.show(
+          context,
+          message: 'ইন্টারনেট সংযোগ নেই',
+          isSuccess: false,
         );
       }
     });

@@ -7,6 +7,7 @@ import '../../base/base_page.dart';
 import '../../helpers/enums.dart';
 import '../../theme/theme.dart';
 
+import 'package:dis_mobile/app/theme/theme.dart';
 class PwdInformationView extends BasePage<PwdInformationVM> {
   @override
   _IDCardPrintViewState createState() => _IDCardPrintViewState();
@@ -25,7 +26,8 @@ class _IDCardPrintViewState extends BaseStatefulPage<PwdInformationVM, PwdInform
       title: Text(
         'প্রতিবন্ধী ব্যক্তির তথ্য যাচাই',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -67,20 +69,8 @@ class _IDCardPrintViewState extends BaseStatefulPage<PwdInformationVM, PwdInform
     return PwdInformationVM(Provider.of(context),Provider.of(context));
   }
 
-  showSnackBar(String message, bool isSuccess ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isSuccess) {
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
 }

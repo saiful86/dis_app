@@ -28,7 +28,8 @@ class _UserProfileViewState extends BaseStatefulPage<UserProfileVM, UserProfileV
       title: Text(
         'Profile',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 18,
           fontWeight: FontWeight.w500,
@@ -334,20 +335,8 @@ class _UserProfileViewState extends BaseStatefulPage<UserProfileVM, UserProfileV
 
   }
 
-  void showSnackBar(String message, bool isSuccess ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  void showSnackBar(String message, bool isSuccess) {
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
 }

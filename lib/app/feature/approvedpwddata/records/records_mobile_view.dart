@@ -61,6 +61,7 @@ class ApprovedRecordsMobileView extends BasePageViewWidget<ApprovedRecordsVM> {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           IconButton(
+                            tooltip: 'পূর্ববর্তী',
                             icon: Icon(Icons.navigate_before_rounded),
                             onPressed:model.startDisplayCount > 1?(){
                               model.previousRecord();
@@ -68,6 +69,7 @@ class ApprovedRecordsMobileView extends BasePageViewWidget<ApprovedRecordsVM> {
                           ),
                           Text('|'),
                           IconButton(
+                            tooltip: 'পরবর্তী',
                             icon: Icon(Icons.navigate_next_rounded),
                             onPressed: model.endDisplayCount < model.totalRecords?(){
                               model.nextRecord();

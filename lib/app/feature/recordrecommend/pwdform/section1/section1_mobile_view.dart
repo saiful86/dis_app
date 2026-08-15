@@ -394,6 +394,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtReligionEnglish,
                                         labelText: 'Enter English Text',
@@ -413,6 +414,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtReligionBangla,
                                         labelText: 'Enter Bangla Text',
@@ -660,6 +662,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtLivingGeoEnglish,
                                         labelText: 'Enter English Text',
@@ -679,6 +682,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtLivingGeoBangla,
                                         labelText: 'Enter Bangla Text',
@@ -891,6 +895,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtEducationalStatusEnglish,
                                         labelText: 'Enter English Text',
@@ -910,6 +915,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtEducationalStatusBangla,
                                         labelText: 'Enter Bangla Text',
@@ -1046,6 +1052,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtDisabilityCauseEnglish,
                                         labelText: 'Enter English Text',
@@ -1065,6 +1072,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtDisabilityCauseBangla,
                                         labelText: 'Enter Bangla Text',
@@ -1207,6 +1215,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                          semanticLabel: S.of(context).twoOfFour,
                                           viewModel: model,
                                         controller: model.txtViolenceDescriptionEnglish,
                                         labelText: 'Enter English Text',
@@ -1226,6 +1235,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                          semanticLabel: S.of(context).twoOfFour,
                                           viewModel: model,
                                         controller: model.txtViolenceDescriptionBangla,
                                         labelText: 'Enter Bangla Text',
@@ -1432,6 +1442,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                          semanticLabel: S.of(context).twoOfFour,
                                           viewModel: model,
                                         controller: model.txtServiceBenefitEnglish,
                                         labelText: 'Enter English Text',
@@ -1451,6 +1462,7 @@ class RecomFormSection1MobileView extends BasePageViewWidget<RecomFormSection1VM
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
                                         viewModel: model,
                                         controller: model.txtServiceBenefitBangla,
                                         labelText: 'Enter Bangla Text',

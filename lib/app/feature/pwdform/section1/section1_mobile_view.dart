@@ -81,9 +81,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                       fontSize: 14,
                                     ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -170,9 +168,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -313,9 +309,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -405,6 +399,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtReligionEnglish,
                                         labelText: 'Enter English Text',
@@ -423,6 +419,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtReligionBangla,
                                         labelText: 'Enter Bangla Text',
@@ -468,9 +466,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -556,9 +552,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -675,6 +669,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtLivingGeoEnglish,
                                         labelText: 'Enter English Text',
@@ -693,6 +689,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtLivingGeoBangla,
                                         labelText: 'Enter Bangla Text',
@@ -739,9 +737,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -907,6 +903,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtEducationalStatusEnglish,
                                         labelText: 'Enter English Text',
@@ -925,6 +923,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtEducationalStatusBangla,
                                         labelText: 'Enter Bangla Text',
@@ -971,9 +971,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text: TextSpan(
                                         text: ' *',
                                         style:
@@ -1061,6 +1059,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtDisabilityCauseEnglish,
                                         labelText: 'Enter English Text',
@@ -1079,6 +1079,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtDisabilityCauseBangla,
                                         labelText: 'Enter Bangla Text',
@@ -1115,9 +1117,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '১০. নির্যাতনের বিবরণ (প্রযোজ্যক্ষেত্রে উত্তর একাধিক হতে পারে)',
                                     style: TextStyle(
@@ -1249,6 +1249,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtViolenceDescriptionEnglish,
                                         labelText: 'Enter English Text',
@@ -1267,6 +1269,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtViolenceDescriptionBangla,
                                         labelText: 'Enter Bangla Text',
@@ -1303,9 +1307,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '১১. সরকারি/বেসরকারি সেবা বা সুবিধাপ্রাপ্তির বিবরণ (প্রযোজ্যক্ষেত্রে উত্তর একাধিক হতে পারে)',
                                     style: TextStyle(
@@ -1512,6 +1514,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtServiceBenefitEnglish,
                                         labelText: 'Enter English Text',
@@ -1530,6 +1534,8 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).twoOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtServiceBenefitBangla,
                                         labelText: 'Enter Bangla Text',
@@ -1566,9 +1572,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 maxLines: 2,
                                 overflow: TextOverflow.ellipsis,
                                 text: TextSpan(
@@ -1709,9 +1713,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -1772,9 +1774,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Semantics(
-                              label: 'Mandatory Field',
-                              child: RichText(
+                            ExcludeSemantics(child: RichText(
                                 text: TextSpan(
                                     text: '১৫. কোনো সমিতি/সামাজিক সংগঠন/ প্রতিবন্ধী সংগঠনের সদস্য কি?',
                                     style: TextStyle(
@@ -1853,9 +1853,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -1931,9 +1929,7 @@ class Section1DataMobileView extends BasePageViewWidget<Section1DataVM> {
                                     ),
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(

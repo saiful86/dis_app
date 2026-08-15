@@ -83,9 +83,7 @@ class Section2DataMobileView extends BasePageViewWidget<Section2DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(
@@ -348,6 +346,8 @@ class Section2DataMobileView extends BasePageViewWidget<Section2DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).threeOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtProfessionEnglish,
                                         labelText: 'Enter English Text',
@@ -366,6 +366,8 @@ class Section2DataMobileView extends BasePageViewWidget<Section2DataVM> {
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).threeOfFour,
+                                        isRequired: true,
                                         viewModel: model,
                                         controller: model.txtProfessionBangla,
                                         labelText: 'Enter Bangla Text',
@@ -412,9 +414,7 @@ class Section2DataMobileView extends BasePageViewWidget<Section2DataVM> {
                                     fontSize: 14,
                                   ),
                                 ),
-                                Semantics(
-                                  label: 'Mandatory Field',
-                                  child: RichText(
+                                ExcludeSemantics(child: RichText(
                                       text:  TextSpan(
                                         text:' *',
                                         style: TextStyle(

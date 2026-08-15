@@ -68,6 +68,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInEn,
                           viewModel: model,
                           controller: model.nameOfPWDEng,
                           labelText: '',
@@ -116,6 +117,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nameInBl,
                           viewModel: model,
                           controller: model.nameOfPWDBng,
                           labelText: '',
@@ -143,6 +145,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInEn,
                           viewModel: model,
                           controller: model.nationalityEng,
                           labelText: '',
@@ -170,6 +173,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalityInBl,
                           viewModel: model,
                           controller: model.nationalityBng,
                           labelText: '',
@@ -357,6 +361,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                            semanticLabel: S.of(context).motherNameInEn,
                             viewModel: model,
                           controller: model.motherNameEng,
                           labelText: '',
@@ -411,6 +416,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).motherNameInBl,
                           viewModel: model,
                           controller: model.motherNameBng,
                           labelText: '',
@@ -451,6 +457,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInEn,
                           viewModel: model,
                           controller: model.fatherNameEng,
                           labelText: '',
@@ -491,6 +498,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).fatherNameInBl,
                           viewModel: model,
                           controller: model.fatherNameBng,
                           labelText: '',
@@ -519,6 +527,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInEn,
                           viewModel: model,
                           controller: model.spouseNameEng,
                           labelText: '',
@@ -547,6 +556,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).spouseNameInBl,
                           viewModel: model,
                           controller: model.spouseNameBng,
                           labelText: '',
@@ -576,6 +586,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInEn,
                           viewModel: model,
                           controller: model.guardianNameEng,
                           labelText: '',
@@ -604,6 +615,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianNameInBl,
                           viewModel: model,
                           controller: model.guardianNameBng,
                           labelText: '',
@@ -633,6 +645,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInEn,
                           viewModel: model,
                           controller: model.informerNameEng,
                           labelText: '',
@@ -661,6 +674,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerNameInBl,
                           viewModel: model,
                           controller: model.informerNameBng,
                           labelText: '',
@@ -690,6 +704,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationInEn,
                           viewModel: model,
                           controller: model.relationEng,
                           labelText: '',
@@ -718,6 +733,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).informerRelationBl,
                           viewModel: model,
                           controller: model.relationBng,
                           labelText: '',
@@ -759,6 +775,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).guardianMobileNo,
                           viewModel: model,
                           controller: model.mobileNo,
                           labelText: '',
@@ -787,6 +804,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).emailAddress,
                           viewModel: model,
                           controller: model.emailAddress,
                           labelText: '',
@@ -857,6 +875,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           ),
                           child: IgnorePointer(
                             child: AppTextField(
+                              semanticLabel: S.of(context).dateOfBirth,
                               viewModel: model,
                               readOnly: true,
                               controller: model.dateOfBirth,
@@ -887,6 +906,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageEn,
                           viewModel: model,
                           controller: model.ageEng,
                           labelText: '',
@@ -913,6 +933,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).ageBl,
                           viewModel: model,
                           controller: model.ageBng,
                           labelText: '',
@@ -1052,6 +1073,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleEn,
                           viewModel: model,
                           controller: model.familyMemberMaleEng,
                           labelText: '',
@@ -1078,6 +1100,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).maleBl,
                           viewModel: model,
                           controller: model.familyMemberMaleBng,
                           labelText: '',
@@ -1106,6 +1129,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleEn,
                           viewModel: model,
                           controller: model.familyMemberFemaleEng,
                           labelText: '',
@@ -1132,6 +1156,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).femaleBl,
                           viewModel: model,
                           controller: model.familyMemberFemaleBng,
                           labelText: '',
@@ -1160,6 +1185,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderEn,
                           viewModel: model,
                           controller: model.familyMemberThirdGenderEng,
                           labelText: '',
@@ -1186,6 +1212,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).thirdGenderBl,
                           viewModel: model,
                           controller: model.familyMemberThirdGenderBng,
                           labelText: '',
@@ -1213,6 +1240,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalEn,
                           viewModel: model,
                           controller: model.familyMemberTotalEng,
                           labelText: '',
@@ -1239,6 +1267,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).totalBl,
                           viewModel: model,
                           controller: model.familyMemberTotalBng,
                           labelText: '',
@@ -1280,6 +1309,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).nationalId,
                           viewModel: model,
                           controller: model.nationalIdNo,
                           labelText: '',
@@ -1335,6 +1365,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).birthRegistrationNo,
                           viewModel: model,
                           controller: model.birthRegistrationNo,
                           labelText: '',
@@ -2282,6 +2313,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseEn,
                           viewModel: model,
                           controller: model.preHouseNoEng,
                           labelText: '',
@@ -2320,6 +2352,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseBl,
                           viewModel: model,
                           controller: model.preHouseNoBng,
                           labelText: '',
@@ -3311,6 +3344,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseEn,
                           viewModel: model,
                           controller: model.perHouseNoEng,
                           labelText: '',
@@ -3349,6 +3383,7 @@ class EditIntroMobileView extends BasePageViewWidget<EditIntroDataVM> {
                           top: 05,
                         ),
                         child: AppTextField(
+                          semanticLabel: S.of(context).perHouseBl,
                           viewModel: model,
                           controller: model.perHouseNoBng,
                           labelText: '',

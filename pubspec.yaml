@@ -71,6 +71,7 @@ dev_dependencies:
   build_runner: ^2.15.1
   #build_runner: 2.4.9
   json_serializable: ^6.14.1
+  intl_utils: ^2.8.16
 
 flutter_intl:
   enabled: true
@@ -84,6 +85,9 @@ flutter:
     - assets/images/
     - assets/fitness_app/
     - assets/json/
+    # Also declared as font families under `fonts:` below. Both entries are
+    # needed: the family registration makes them usable in TextStyle, while
+    # these asset paths are what the ID-card PDF loads via rootBundle.load.
     - assets/fonts/SolaimanLipi.ttf
     - assets/fonts/NotoSansBengali-Regular.ttf
     - assets/fonts/NotoSansBengali_ExtraCondensed-Regular.ttf
@@ -102,7 +106,27 @@ flutter:
           weight: 700
     - family: Roboto
       fonts:
-        - asset: assets/fonts/Roboto-Bold.ttf
         - asset: assets/fonts/Roboto-Regular.ttf
+          weight: 400
         - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+    # Bengali families. These were shipped under `assets:` only, which bundles
+    # the files but never registers them as usable families - so every Bengali
+    # string fell back to whatever the device provided, because the WorkSans
+    # and Roboto families above carry no Bengali glyphs.
+    - family: SolaimanLipi
+      fonts:
+        - asset: assets/fonts/SolaimanLipi.ttf
+          weight: 400
+        - asset: assets/fonts/SolaimanLipi_Bold.ttf
+          weight: 700
+    - family: NotoSansBengali
+      fonts:
+        - asset: assets/fonts/NotoSansBengali-Regular.ttf
+          weight: 400
+    - family: HindSiliguri
+      fonts:
+        - asset: assets/fonts/HindSiliguri-Regular.ttf
           weight: 400

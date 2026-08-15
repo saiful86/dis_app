@@ -72,7 +72,7 @@ class GlassView extends StatelessWidget {
                         child: SizedBox(
                           width: 80,
                           height: 80,
-                          child: Image.asset("assets/fitness_app/glass.png"),
+                          child: ExcludeSemantics(child: Image.asset("assets/fitness_app/glass.png")),
                         ),
                       )
                     ],

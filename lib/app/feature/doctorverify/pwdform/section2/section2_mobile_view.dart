@@ -294,6 +294,7 @@ class DoctorVerifyFormSection2MobileView extends BasePageViewWidget<DoctorVerify
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).threeOfFour,
                                         viewModel: model,
                                         controller: model.txtProfessionEnglish,
                                         labelText: 'Enter English Text',
@@ -313,6 +314,7 @@ class DoctorVerifyFormSection2MobileView extends BasePageViewWidget<DoctorVerify
                                         top: 05,
                                       ),
                                       child: AppTextField(
+                                        semanticLabel: S.of(context).threeOfFour,
                                         viewModel: model,
                                         controller: model.txtProfessionBangla,
                                         labelText: 'Enter Bangla Text',

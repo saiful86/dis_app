@@ -24,7 +24,8 @@ class _OfficeUserViewState extends BaseStatefulPage<OfficeContactVM, OfficeConta
       title: Text(
         'যোগাযোগ',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -64,21 +65,8 @@ class _OfficeUserViewState extends BaseStatefulPage<OfficeContactVM, OfficeConta
     return OfficeContactVM( Provider.of<UserProvider>(context).user,Provider.of<OfficeUserListUseCase>(context),Provider.of(context),Provider.of(context));
   }
 
-  showSnackBar(String message, bool isSuccess ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      duration: Duration(milliseconds: 1000),
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isSuccess) {
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
 }

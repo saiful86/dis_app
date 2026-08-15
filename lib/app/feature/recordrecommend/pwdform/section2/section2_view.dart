@@ -10,6 +10,7 @@ import 'package:dis_mobile/generated/l10n.dart';
 import 'section2data_vm.dart';
 
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class RecomFormSection2View extends BasePage<RecomFormSection2VM> {
 
   final PwdData _pwdData;
@@ -22,12 +23,16 @@ class RecomFormSection2View extends BasePage<RecomFormSection2VM> {
 class _RecomSection2DataViewState
     extends BaseStatefulPage<RecomFormSection2VM, RecomFormSection2View> {
   @override
+  FormStep get formStep => const FormStep(3, 6);
+
+  @override
   PreferredSizeWidget buildAppbar() {
     return AppBar(
       iconTheme: IconThemeData(
         color: Colors.white, //change your color here
       ),
       leading: new IconButton(
+        tooltip: 'পিছনে যান',
         iconSize: 22,
         icon: new Icon(Icons.arrow_back),
         onPressed: () => Navigator.of(context).pop(),
@@ -35,6 +40,7 @@ class _RecomSection2DataViewState
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 22,
           icon: Icon(Icons.arrow_forward),
           onPressed: () {
@@ -46,7 +52,8 @@ class _RecomSection2DataViewState
       title: Text(
         'সেকশন-২ ',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -71,20 +78,8 @@ class _RecomSection2DataViewState
     });
   }
 
-  showSnackBar(String message, bool isError ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   @override

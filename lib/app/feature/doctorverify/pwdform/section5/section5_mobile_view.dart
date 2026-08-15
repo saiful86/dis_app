@@ -128,7 +128,7 @@ class DoctorVerifyFormSection5MobileView extends BasePageViewWidget<DoctorVerify
                                       ),
                                       child:
                                       model.pwdData.viewOnly!?Image.network(model.pwdData.photoUrl??""):
-                                      model.imagePath == null ? Image.asset("assets/images/inviteImage.png"):Image.file(File(model.imagePath)),
+                                      model.imagePath == null ? Semantics(image: true, label: 'ছবি পাওয়া যায়নি', child: Image.asset("assets/images/inviteImage.png")):Image.file(File(model.imagePath)),
                                       //Image.network(model.pwdData.photoUrl),
                                     ),
                                     SizedBox(width: 10,),
@@ -203,6 +203,8 @@ class DoctorVerifyFormSection5MobileView extends BasePageViewWidget<DoctorVerify
                               child: Container(
                                 color: Colors.white,
                                 child: AppTextField(
+                                                                    // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Data Entry Operator Name, English',
                                   viewModel: model,
                                   controller: model.nameOfDataEntryOperatorEng,
                                   labelText: '',
@@ -241,6 +243,8 @@ class DoctorVerifyFormSection5MobileView extends BasePageViewWidget<DoctorVerify
                               child: Container(
                                 color: Colors.white,
                                 child: AppTextField(
+                                                                    // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Data Entry Operator Name, Bengali',
                                   viewModel: model,
                                   controller: model.nameOfDataEntryOperatorBng,
                                   labelText: '',

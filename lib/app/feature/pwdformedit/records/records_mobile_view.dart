@@ -60,6 +60,7 @@ class EditRecordsMobileView extends BasePageViewWidget<EditRecordsVM> {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           IconButton(
+                            tooltip: 'পূর্ববর্তী',
                             icon: Icon(Icons.navigate_before_rounded),
                             onPressed:model.startDisplayCount > 1?(){
                               model.previousRecord();
@@ -67,6 +68,7 @@ class EditRecordsMobileView extends BasePageViewWidget<EditRecordsVM> {
                           ),
                           Text('|'),
                           IconButton(
+                            tooltip: 'পরবর্তী',
                             icon: Icon(Icons.navigate_next_rounded),
                             onPressed: model.endDisplayCount < model.totalRecords?(){
                               model.nextRecord();
@@ -190,6 +192,8 @@ class SearchCard extends StatelessWidget {
                               top: 05,
                             ),
                             child: AppTextField(
+                              semanticLabel: S.of(context).nameInEn,
+                              isRequired: true,
                               viewModel: model,
                               controller: model.nameOfPWDEng,
                               labelText: '',
@@ -230,6 +234,8 @@ class SearchCard extends StatelessWidget {
                               top: 05,
                             ),
                             child: AppTextField(
+                                                            // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Form ID',
                               viewModel: model,
                               controller: model.formID,
                               labelText: '',
@@ -269,6 +275,8 @@ class SearchCard extends StatelessWidget {
                               top: 05,
                             ),
                             child: AppTextField(
+                                                            // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'PWD ID',
                               viewModel: model,
                               controller: model.pwdId,
                               labelText: '',

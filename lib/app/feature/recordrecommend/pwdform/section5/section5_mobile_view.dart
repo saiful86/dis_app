@@ -151,7 +151,7 @@ class RecomFormSection5MobileView extends BasePageViewWidget<RecomFormSection5VM
                                       ),
                                       child:
                                       model.pwdData.viewOnly!?Image.network(model.pwdData.photoUrl??""):
-                                      model.imagePath == null ? Image.asset("assets/images/inviteImage.png"):Image.file(File(model.imagePath)),
+                                      model.imagePath == null ? Semantics(image: true, label: 'ছবি পাওয়া যায়নি', child: Image.asset("assets/images/inviteImage.png")):Image.file(File(model.imagePath)),
                                       //Image.network(model.pwdData.photoUrl),
                                     ),
                                     SizedBox(width: 10,),
@@ -226,6 +226,8 @@ class RecomFormSection5MobileView extends BasePageViewWidget<RecomFormSection5VM
                               child: Container(
                                 color: Colors.white,
                                 child: AppTextField(
+                                                                    // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Data Entry Operator Name, English',
                                   viewModel: model,
                                   controller: model.nameOfDataEntryOperatorEng,
                                   labelText: '',
@@ -264,6 +266,8 @@ class RecomFormSection5MobileView extends BasePageViewWidget<RecomFormSection5VM
                               child: Container(
                                 color: Colors.white,
                                 child: AppTextField(
+                                                                    // TODO(a11y): name derived from the field - confirm wording.
+semanticLabel: 'Data Entry Operator Name, Bengali',
                                   viewModel: model,
                                   controller: model.nameOfDataEntryOperatorBng,
                                   labelText: '',

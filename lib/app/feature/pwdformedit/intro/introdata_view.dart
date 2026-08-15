@@ -9,12 +9,16 @@ import 'package:provider/provider.dart';
 import 'introdata_mobile_view.dart';
 import 'introdata_vm.dart';
 
+import 'package:dis_mobile/app/widgets/form_step_indicator.dart';
 class EditIntroDataView extends BasePage<EditIntroDataVM> {
   @override
   _EditIntroDataViewState createState() => _EditIntroDataViewState();
 }
 
 class _EditIntroDataViewState extends BaseStatefulPage<EditIntroDataVM, EditIntroDataView> {
+  @override
+  FormStep get formStep => const FormStep(1, 6);
+
   @override
   PreferredSizeWidget buildAppbar() {
     return AppBar(
@@ -24,6 +28,7 @@ class _EditIntroDataViewState extends BaseStatefulPage<EditIntroDataVM, EditIntr
       backgroundColor: AppColors.appBarColor,
       actions: <Widget>[
         IconButton(
+          tooltip: 'পরবর্তী',
           iconSize: 24,
           icon: Icon(
             Icons.arrow_forward,
@@ -38,7 +43,8 @@ class _EditIntroDataViewState extends BaseStatefulPage<EditIntroDataVM, EditIntr
       title: Text(
         S.of(context).introPartLabel,
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -97,20 +103,8 @@ class _EditIntroDataViewState extends BaseStatefulPage<EditIntroDataVM, EditIntr
     return EditIntroDataVM(Provider.of(context),Provider.of(context));
   }
 
-  showSnackBar(String message, bool isError ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isError?AppColors.red:AppColors.greenDark,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isError) {
+    showAccessibleSnackBar(message: message, isSuccess: !isError);
   }
 
   showAlertDialog(String message) {

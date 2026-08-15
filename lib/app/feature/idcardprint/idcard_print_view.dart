@@ -24,7 +24,8 @@ class _IDCardPrintViewState extends BaseStatefulPage<IDCardPrintVM, IDCardPrintV
       title: Text(
         'প্রিন্টকৃত আইডির পরিমান ',
         style: TextStyle(
-          fontFamily: 'Barlow',
+          fontFamily: AppFonts.primary,
+                    fontFamilyFallback: AppFonts.fallback,
           color: AppColors.white,
           fontSize: 20,
           fontWeight: FontWeight.w500,
@@ -51,20 +52,8 @@ class _IDCardPrintViewState extends BaseStatefulPage<IDCardPrintVM, IDCardPrintV
     return IDCardPrintVM( Provider.of<UserProvider>(context).user);
   }
 
-  showSnackBar(String message, bool isSuccess ) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      backgroundColor: isSuccess?AppColors.greenDark:AppColors.red,
-      content: Row(
-        children: [
-          Flexible(
-            child:  Text(
-              message,
-              style: TextStyle(color: AppColors.white),
-            ),
-          ),
-        ],
-      ),
-    ));
+  showSnackBar(String message, bool isSuccess) {
+    showAccessibleSnackBar(message: message, isSuccess: isSuccess);
   }
 
 }
