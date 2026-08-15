@@ -28,8 +28,8 @@ android {
         applicationId "bd.gov.dis.dis_mobile"
         minSdk 24
         targetSdk 36
-        versionCode 112
-        versionName "1.12"
+        versionCode 101
+        versionName "1.01"
         multiDexEnabled true
     }
 
