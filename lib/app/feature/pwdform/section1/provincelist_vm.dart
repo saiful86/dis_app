@@ -10,7 +10,7 @@ class ProvinceListVM extends BaseVM {
 
   bool get error => _error;
 
-  ProvinceListVM(this._fetchProvincesUseCase, {busy: true}) : super(busy: busy);
+  ProvinceListVM(this._fetchProvincesUseCase, {busy = true}) : super(busy: busy);
 
   List<Province> get provinces => _provinces;
 

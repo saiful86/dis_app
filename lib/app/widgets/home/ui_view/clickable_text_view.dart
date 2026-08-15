@@ -10,7 +10,7 @@ class ClickableTextView extends StatelessWidget {
   const ClickableTextView(
       {Key? key,
         required this.clickOnTab,
-        this.titleTxt: "",
+        this.titleTxt = "",
         required this.animationController,
         required this.animation})
       : super(key: key);

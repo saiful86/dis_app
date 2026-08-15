@@ -5,7 +5,7 @@ class IDCardPrintVM extends BaseVM {
 
   final User _user;
 
-  IDCardPrintVM(this._user,{busy: false}) : super(busy: busy);
+  IDCardPrintVM(this._user,{busy = false}) : super(busy: busy);
 
   @override
   void initState() {

@@ -13,7 +13,7 @@ class NetworkNotifier {
 
   void startListening(BuildContext context) {
     _subscription = _connectivity.onConnectivityChanged.listen((_) async {
-      bool hasInternet = await InternetConnectionChecker().hasConnection;
+      bool hasInternet = await InternetConnectionChecker.instance.hasConnection;
       if (!hasInternet && context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(

@@ -35,7 +35,7 @@ class PrintedEditRecordsVM extends BaseVM {
   int _totalRecords = 0;
 
   PrintedEditRecordsVM(this._apiSaveOfficePwdData, this._fetchAreaDataUseCase,this._pwdDataByFormIdUseCase,this._getPwdEditRecordUseCase,
-  this._transferAreaDataUseCase,this._user,{busy: false}) : super(busy: busy);
+  this._transferAreaDataUseCase,this._user,{busy = false}) : super(busy: busy);
 
   @override
   void initState() {

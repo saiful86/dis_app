@@ -386,7 +386,7 @@ class IntroDataVM extends BaseVM {
     notifyListeners();
   }
 
-  IntroDataVM(this._fetchAreaDataUseCase, this._apiSaveOfficePwdData,{busy: false}) : super(busy: busy){
+  IntroDataVM(this._fetchAreaDataUseCase, this._apiSaveOfficePwdData,{busy = false}) : super(busy: busy){
     _apiSaveOfficePwdData.doneIntro = false;
     _apiSaveOfficePwdData.doneSection1 = false;
     _apiSaveOfficePwdData.doneSection2 = false;

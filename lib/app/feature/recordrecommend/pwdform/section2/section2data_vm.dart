@@ -36,7 +36,7 @@ class RecomFormSection2VM extends BaseVM {
   TextEditingController get txtProfessionBangla => _txtProfessionBangla;
   TextEditingController get txtProfessionEnglish => _txtProfessionEnglish;
 
-  RecomFormSection2VM(this._apiSaveOfficePwdData,this._pwdData,{busy: false}) : super(busy: busy){
+  RecomFormSection2VM(this._apiSaveOfficePwdData,this._pwdData,{busy = false}) : super(busy: busy){
 
     _pwdData.professionIds!.split(',').forEach((v){
       if(v=='70'){_selectedProfessionNoNeed=true;}

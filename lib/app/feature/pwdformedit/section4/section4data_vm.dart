@@ -24,7 +24,7 @@ class EditSection4VM extends BaseVM {
   List<ItemData>? _disabilityDegrees;
 
   EditSection4VM(this._apiSaveOfficePwdData,this._getDoctorInfoUseCase,
-      this._disabilityDataUseCase, {busy: false}) : super(busy: busy) {
+      this._disabilityDataUseCase, {busy = false}) : super(busy: busy) {
 
     setFormDataFromApiSaveOfficePwdData();
 

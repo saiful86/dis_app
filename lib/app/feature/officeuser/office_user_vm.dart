@@ -36,7 +36,7 @@ class OfficeUserVM extends BaseVM {
   final ExpandableController expandableController = ExpandableController(initialExpanded: true);
 
 
-  OfficeUserVM(this._user,this._officeUserListUseCase,this._fetchAreaDataUseCase,{busy: false}) : super(busy: busy);
+  OfficeUserVM(this._user,this._officeUserListUseCase,this._fetchAreaDataUseCase,{busy = false}) : super(busy: busy);
 
   final PublishSubject<OfficeUserDataState> _officeUserDataState =
   PublishSubject<OfficeUserDataState>();

@@ -10,7 +10,7 @@ class DoctorVerifyFormSection3VM extends BaseVM {
 
   final PwdData _pwdData;
 
-  DoctorVerifyFormSection3VM(this._pwdData, {busy: false}) : super(busy: busy);
+  DoctorVerifyFormSection3VM(this._pwdData, {busy = false}) : super(busy: busy);
 
   PwdData get pwdData => _pwdData;
 

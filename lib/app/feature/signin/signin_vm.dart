@@ -19,7 +19,7 @@ class SignInVM extends BaseVM {
   final TextEditingController userIdEC = TextEditingController();
   final TextEditingController userPasswordEC = TextEditingController();
 
-  SignInVM(this._signInUseCase,this._generateOtpUseCase, {busy: false}) : super(busy: busy);
+  SignInVM(this._signInUseCase,this._generateOtpUseCase, {busy = false}) : super(busy: busy);
 
   @override
   void initState() {

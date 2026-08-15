@@ -7,7 +7,7 @@ class DoctorVerifyFormIntroVM extends BaseVM {
 
   final PwdData _pwdData;
 
-  DoctorVerifyFormIntroVM(this._pwdData, {busy: false}) : super(busy: busy);
+  DoctorVerifyFormIntroVM(this._pwdData, {busy = false}) : super(busy: busy);
 
   final PublishSubject<DoctorVerifyPWDDataState> _introDataState =
       PublishSubject<DoctorVerifyPWDDataState>();

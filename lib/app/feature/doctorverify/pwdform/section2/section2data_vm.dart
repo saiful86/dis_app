@@ -36,7 +36,7 @@ class DoctorVerifyFormSection2VM extends BaseVM {
   TextEditingController get txtProfessionBangla => _txtProfessionBangla;
   TextEditingController get txtProfessionEnglish => _txtProfessionEnglish;
 
-  DoctorVerifyFormSection2VM(this._apiSaveOfficePwdData,this._pwdData,{busy: false}) : super(busy: busy){
+  DoctorVerifyFormSection2VM(this._apiSaveOfficePwdData,this._pwdData,{busy = false}) : super(busy: busy){
 
     _pwdData.professionIds!.split(',').forEach((v){
       if(v=='70'){_selectedProfessionNoNeed=true;}

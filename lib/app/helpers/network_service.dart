@@ -10,6 +10,6 @@ class NetworkService {
     }
 
     // Check actual internet connection
-    return await InternetConnectionChecker().hasConnection;
+    return await InternetConnectionChecker.instance.hasConnection;
   }
 }

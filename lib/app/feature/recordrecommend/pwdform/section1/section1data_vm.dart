@@ -74,7 +74,7 @@ class RecomFormSection1VM extends BaseVM {
   bool _selectedServiceBenefit11 = false; //68
   bool _selectedServiceBenefit9 = false; //69
 
-  RecomFormSection1VM(this._apiSaveOfficePwdData, this._pwdData,{busy: false}) : super(busy: busy){
+  RecomFormSection1VM(this._apiSaveOfficePwdData, this._pwdData,{busy = false}) : super(busy: busy){
 
     if(_pwdData.violenceDescriptionIds!=null) {
       _pwdData.violenceDescriptionIds!.split(',').forEach((v) {

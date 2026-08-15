@@ -38,7 +38,7 @@ class OfficeContactVM extends BaseVM {
   final ExpandableController expandableController = ExpandableController(initialExpanded: true);
 
 
-  OfficeContactVM(this._user,this._officeUserListUseCase,this._fetchAreaDataUseCase,this._officeContactDataUseCase,{busy: false}) : super(busy: busy);
+  OfficeContactVM(this._user,this._officeUserListUseCase,this._fetchAreaDataUseCase,this._officeContactDataUseCase,{busy = false}) : super(busy: busy);
 
   final PublishSubject<OfficeUserDataState> _officeUserDataState =
   PublishSubject<OfficeUserDataState>();

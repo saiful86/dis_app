@@ -42,7 +42,7 @@ class DoctorVerifyFormSection5VM extends BaseVM {
   String _imagePath = '';
 
   DoctorVerifyFormSection5VM(this._pwdData, this._apiSaveOfficePwdData,
-      this._saveDoctorVerifyPWDDataUseCase, this._preferences,this._user, {busy: false}) : super(busy: busy){
+      this._saveDoctorVerifyPWDDataUseCase, this._preferences,this._user, {busy = false}) : super(busy: busy){
 
     if(_pwdData.viewOnly!) {
       _nameOfDataEntryOperatorEng.text = _pwdData?.dataEntryNameEnglish??'';

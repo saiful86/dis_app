@@ -90,7 +90,7 @@ class EditSection1DataVM extends BaseVM {
   String _selectedDependant = ''; //'(2) No';
   String _selectedObtainedCertificate = ''; //'(2) No';
 
-  EditSection1DataVM(this._apiSaveOfficePwdData,{busy: false}) : super(busy: busy){
+  EditSection1DataVM(this._apiSaveOfficePwdData,{busy = false}) : super(busy: busy){
 
     setFormDataFromApiSaveOfficePwdData();
 

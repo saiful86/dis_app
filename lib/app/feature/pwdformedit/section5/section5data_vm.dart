@@ -37,7 +37,7 @@ class EditFormSection5VM extends BaseVM {
 
   String? _imagePath;
 
-  EditFormSection5VM(this._apiSaveOfficePwdData, this._editPwdFormUseCase, this._preferences, {busy: false}) : super(busy: busy){
+  EditFormSection5VM(this._apiSaveOfficePwdData, this._editPwdFormUseCase, this._preferences, {busy = false}) : super(busy: busy){
     setFormDataFromApiSaveOfficePwdData();
   }
 

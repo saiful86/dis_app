@@ -36,7 +36,7 @@ class EditSection2DataVM extends BaseVM {
   TextEditingController get txtProfessionBangla => _txtProfessionBangla; //86;
   TextEditingController get txtProfessionEnglish => _txtProfessionEnglish;
 
-  EditSection2DataVM(this._apiSaveOfficePwdData,{busy: false}) : super(busy: busy){
+  EditSection2DataVM(this._apiSaveOfficePwdData,{busy = false}) : super(busy: busy){
 
     setFormDataFromApiSaveOfficePwdData();
 

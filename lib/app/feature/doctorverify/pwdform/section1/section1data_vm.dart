@@ -74,7 +74,7 @@ class DoctorVerifyFormSection1VM extends BaseVM {
   bool _selectedServiceBenefit11 = false; //68
   bool _selectedServiceBenefit9 = false; //69
 
-  DoctorVerifyFormSection1VM(this._apiSaveOfficePwdData, this._pwdData,{busy: false}) : super(busy: busy){
+  DoctorVerifyFormSection1VM(this._apiSaveOfficePwdData, this._pwdData,{busy = false}) : super(busy: busy){
 
     if(_pwdData.violenceDescriptionIds!=null) {
       _pwdData.violenceDescriptionIds!.split(',').forEach((v) {

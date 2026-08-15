@@ -35,7 +35,7 @@ class ApprovedRecordsVM extends BaseVM {
   int _totalRecords = 0;
 
   ApprovedRecordsVM(this._fetchAreaDataUseCase, this._approvedPwdRecordUseCase, this._pwdDataByFormIdUseCase,
-      this._transferAreaDataUseCase,this._user,{busy: false}) : super(busy: busy);
+      this._transferAreaDataUseCase,this._user,{busy = false}) : super(busy: busy);
 
   @override
   void initState() {

@@ -6,7 +6,7 @@ class HomeVM extends BaseVM {
 
   final FetchDisStatusUseCase _fetchDisStatusUseCase;
 
-  HomeVM(this._fetchDisStatusUseCase, {busy: false}) : super(busy: busy){
+  HomeVM(this._fetchDisStatusUseCase, {busy = false}) : super(busy: busy){
     getDisStatusList();
   }
 

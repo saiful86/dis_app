@@ -54,7 +54,7 @@ class EditSection3DataVM extends BaseVM {
   User? user;
   String? _imagePath;
 
-  EditSection3DataVM(this._saveOfficePWDFormUseCase,this._apiSaveOfficePwdData, {busy: false}) : super(busy: busy){
+  EditSection3DataVM(this._saveOfficePWDFormUseCase,this._apiSaveOfficePwdData, {busy = false}) : super(busy: busy){
 
     setFormDataFromApiSaveOfficePwdData();
 

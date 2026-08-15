@@ -7,7 +7,7 @@ class RecomFormIntroVM extends BaseVM {
 
   final PwdData _pwdData;
 
-  RecomFormIntroVM(this._pwdData, {busy: false}) : super(busy: busy);
+  RecomFormIntroVM(this._pwdData, {busy = false}) : super(busy: busy);
 
   final PublishSubject<DoctorVerifyPWDDataState> _introDataState =
       PublishSubject<DoctorVerifyPWDDataState>();

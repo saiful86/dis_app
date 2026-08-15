@@ -91,7 +91,7 @@ class Section1DataVM extends BaseVM {
   String _selectedDependant = ''; //'(2) No';
   String _selectedObtainedCertificate = ''; //'(2) No';
 
-  Section1DataVM(this._apiSaveOfficePwdData,{busy: false}) : super(busy: busy){
+  Section1DataVM(this._apiSaveOfficePwdData,{busy = false}) : super(busy: busy){
     if(_apiSaveOfficePwdData!=null && _apiSaveOfficePwdData.doneSection1!){
       setFormDataFromApiSaveOfficePwdData();
     }

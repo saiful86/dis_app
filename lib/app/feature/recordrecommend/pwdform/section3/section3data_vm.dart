@@ -10,7 +10,7 @@ class RecomFormSection3VM extends BaseVM {
 
   final PwdData _pwdData;
 
-  RecomFormSection3VM(this._pwdData, {busy: false}) : super(busy: busy);
+  RecomFormSection3VM(this._pwdData, {busy = false}) : super(busy: busy);
 
   PwdData get pwdData => _pwdData;
 
