@@ -1,0 +1,1183 @@
+{
+  "FormEntity": [
+    {
+      "PwdFormEntityId": 1,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Bengali",
+      "ElementTextBn": "(১) বাঙ্গালী",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 2,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Chakma",
+      "ElementTextBn": "(২) চাকমা",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 3,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Marma",
+      "ElementTextBn": "(৩) মারমা",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 4,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Tipra",
+      "ElementTextBn": "(৪) টিপরা",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 5,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Tanchanga",
+      "ElementTextBn": "(৫) তঞ্চংগ্যা",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 6,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Murong",
+      "ElementTextBn": "(৬) মুরং",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 7,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Saotal",
+      "ElementTextBn": "(৭) সাঁওতাল",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 8,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(8) Khasia",
+      "ElementTextBn": "(৮) খাসিয়া",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 9,
+      "ElementId": 9,
+      "ElementOrder": 9,
+      "ElementTextEn": "(10) Garo",
+      "ElementTextBn": "(১০) গারো",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 10,
+      "ElementId": 10,
+      "ElementOrder": 10,
+      "ElementTextEn": "(11) Khajon",
+      "ElementTextBn": "(১১)খাজন",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 11,
+      "ElementId": 11,
+      "ElementOrder": 11,
+      "ElementTextEn": "(09) Others",
+      "ElementTextBn": "(০৯) অন্যান্য",
+      "ElementTable": "ethnicity",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 12,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Male",
+      "ElementTextBn": "(১) পুরুষ",
+      "ElementTable": "gender",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 13,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Female",
+      "ElementTextBn": "(২) মহিলা",
+      "ElementTable": "gender",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 14,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Third Gender",
+      "ElementTextBn": "(৩) হিজড়া",
+      "ElementTable": "gender",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 15,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Unmarried",
+      "ElementTextBn": "(১) অবিবাহিত",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 16,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Married",
+      "ElementTextBn": "(২) বিবাহিত",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 17,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Divorced",
+      "ElementTextBn": "(৩) তালাকপ্রাপ্ত",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 18,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Widow",
+      "ElementTextBn": "(৪) বিধবা",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 19,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Widower",
+      "ElementTextBn": "(৫) বিপত্নীক",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 20,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Polygamy",
+      "ElementTextBn": "(৬) বহুবিবাহ",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 21,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Separated",
+      "ElementTextBn": "(৭) স্বামী / স্ত্রী বিচ্ছিন্ন",
+      "ElementTable": "maritalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 22,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Islam",
+      "ElementTextBn": "(১) ইসলাম",
+      "ElementTable": "religion",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 23,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Hinduism",
+      "ElementTextBn": "(২) হিন্দু",
+      "ElementTable": "religion",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 24,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Buddhism",
+      "ElementTextBn": "(৩) বৌদ্ধ",
+      "ElementTable": "religion",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 25,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Christianity",
+      "ElementTextBn": "(৪) খ্রিস্টান",
+      "ElementTable": "religion",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 26,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "religion",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 27,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Village",
+      "ElementTextBn": "(১) গ্রাম",
+      "ElementTable": "livingArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 28,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) City",
+      "ElementTextBn": "(২) শহর",
+      "ElementTable": "livingArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 29,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Slum",
+      "ElementTextBn": "(৩) বস্তি",
+      "ElementTable": "livingArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 30,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Plain land",
+      "ElementTextBn": "(১) সমতল",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 31,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Haour",
+      "ElementTextBn": "(২) হাওড়",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 32,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Coastal",
+      "ElementTextBn": "(৩) উপকূল",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 33,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Island",
+      "ElementTextBn": "(৪) চর",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 34,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Hill",
+      "ElementTextBn": "(৫) পাহাড়",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 35,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Forest",
+      "ElementTextBn": "(৬) বন",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 36,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "livingGeoArea",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 37,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Illiterate",
+      "ElementTextBn": "(১) নিরক্ষর",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 38,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Literate",
+      "ElementTextBn": "(২) সাক্ষর",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 39,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) P.S.C./Class Five",
+      "ElementTextBn": "(৩) পি এস সি/৫ম শ্রেণি ",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 40,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) J.S.C./Class Eight",
+      "ElementTextBn": "(৪) জে এস সি/৮ম শ্রেণি ",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 41,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) S.S.C.",
+      "ElementTextBn": "(৫) এস এস সি ",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 42,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) H.S.C.",
+      "ElementTextBn": "(৬) এইচ এস সি ",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 43,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Graduate ",
+      "ElementTextBn": "(৭) স্নাতক",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 44,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(8) Post-graduate",
+      "ElementTextBn": "(৮) স্নাতকোত্তর",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 45,
+      "ElementId": 9,
+      "ElementOrder": 9,
+      "ElementTextEn": "(10) Special Education",
+      "ElementTextBn": "(১০) বিশেষ শিক্ষা",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 46,
+      "ElementId": 10,
+      "ElementOrder": 10,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "educationalStatus",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 47,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Congenital",
+      "ElementTextBn": "(১) জন্মগত",
+      "ElementTable": "disabilityCause",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 48,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Accident",
+      "ElementTextBn": "(২) দুর্ঘটনা",
+      "ElementTable": "disabilityCause",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 49,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Illness",
+      "ElementTextBn": "(৩) অসুস্থতা",
+      "ElementTable": "disabilityCause",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 50,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Wrong Treatment",
+      "ElementTextBn": "(৪) ভুল চিকিৎসা",
+      "ElementTable": "disabilityCause",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 51,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "disabilityCause",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 52,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) No",
+      "ElementTextBn": "(১) হয়নি",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 53,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Physical",
+      "ElementTextBn": "(২) শারীরিক",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 54,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Mental",
+      "ElementTextBn": "(৩) মানসিক",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 55,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Sexual",
+      "ElementTextBn": "(৪) যৌন",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 56,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Social",
+      "ElementTextBn": "(৫) সামাজিক",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 57,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Teasing",
+      "ElementTextBn": "(৬) টিজিং",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 58,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "violence",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 59,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Did not receive",
+      "ElementTextBn": "(১) পায়নি",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 60,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Disability Stipend",
+      "ElementTextBn": "(২) প্রতিবন্ধী ভাতা",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 61,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Stipends",
+      "ElementTextBn": "(৩) উপবৃত্তি",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 62,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Microcredit",
+      "ElementTextBn": "(৪) ক্ষুদ্রঋণ",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 63,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Training",
+      "ElementTextBn": "(৫) প্রশিক্ষণ",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 64,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Visual Aids",
+      "ElementTextBn": "(৬) সহায়ক উপকরণ",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 65,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Rehabilitation allowance",
+      "ElementTextBn": "(৭) পুনর্বাসন ভাতা",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 66,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(8) Health Care",
+      "ElementTextBn": "(৮) স্বাস্থ্যসেবা",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 67,
+      "ElementId": 9,
+      "ElementOrder": 9,
+      "ElementTextEn": "(10) Counseling",
+      "ElementTextBn": "(১০) কাউন্সেলিং",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 68,
+      "ElementId": 10,
+      "ElementOrder": 10,
+      "ElementTextEn": "(11) Rehabilitation Services",
+      "ElementTextBn": "(১১) পুনর্বাসন সেবা",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 69,
+      "ElementId": 11,
+      "ElementOrder": 11,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "serviceBenefit",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 70,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Not Applicable",
+      "ElementTextBn": "(১) প্রযোজ্য নয়",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 71,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Agriculture",
+      "ElementTextBn": "(২) কৃষি",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 72,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Business",
+      "ElementTextBn": "(৩) ব্যবসা",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 73,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Government Services",
+      "ElementTextBn": "(৪) সরকারি চাকুরি",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 74,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) NGO Services",
+      "ElementTextBn": "(৫) বেসরকারি চাকুরি",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 75,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Teaching",
+      "ElementTextBn": "(৬) শিক্ষকতা",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 76,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Doctor",
+      "ElementTextBn": "(৭) চিকিৎসা",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 77,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(8) Engineering",
+      "ElementTextBn": "(৮) প্রকৌশল",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 78,
+      "ElementId": 9,
+      "ElementOrder": 9,
+      "ElementTextEn": "(10) Law",
+      "ElementTextBn": "(১০) আইন",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 79,
+      "ElementId": 10,
+      "ElementOrder": 10,
+      "ElementTextEn": "(11) Domestic Work",
+      "ElementTextBn": "(১১) গৃহকর্ম",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 80,
+      "ElementId": 11,
+      "ElementOrder": 11,
+      "ElementTextEn": "(12) Day Labourer",
+      "ElementTextBn": "(১২) দিনমজুর",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 81,
+      "ElementId": 12,
+      "ElementOrder": 12,
+      "ElementTextEn": "(13) Begging",
+      "ElementTextBn": "(১৩) ভিক্ষাবৃত্তি",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 82,
+      "ElementId": 13,
+      "ElementOrder": 13,
+      "ElementTextEn": "(14) Artist",
+      "ElementTextBn": "(১৪) শিল্পী",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 83,
+      "ElementId": 14,
+      "ElementOrder": 14,
+      "ElementTextEn": "(15) Jobless",
+      "ElementTextBn": "(১৫) বেকার",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 84,
+      "ElementId": 15,
+      "ElementOrder": 15,
+      "ElementTextEn": "(16) Study",
+      "ElementTextBn": "(১৬) লেখাপড়া",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 85,
+      "ElementId": 16,
+      "ElementOrder": 16,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "profession",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 86,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Not Applicable",
+      "ElementTextBn": "(১) প্রযোজ্য নয়",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 87,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) No Income",
+      "ElementTextBn": "(২) নাই",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 88,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Below 24,000 Tk",
+      "ElementTextBn": "(৩) টা ২৪,০০০ এর নিচে",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 89,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Between 24,000-48,000 Tk",
+      "ElementTextBn": "(৪) টা ২৪,০০০-৪৮,০০০",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 90,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Between 48,000-72,000 Tk",
+      "ElementTextBn": "(৫) টা ৪৮,০০০-৭২,০০০",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 91,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Between 72,000-1,08,000 Tk",
+      "ElementTextBn": "(৬) টা ৭২,০০০-১,০৮,০০০",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 92,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Between 1,08,000-2,40,000 Tk",
+      "ElementTextBn": "(৭) টা ১,০৮,০০০-২,৪০,০০০",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 93,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(8) 2,40,000 Tk and Above",
+      "ElementTextBn": "(৮)টা ২,৪০,০০০ এবং তদূর্ধ্ব",
+      "ElementTable": "yearlyIncome",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 94,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(01) Autism",
+      "ElementTextBn": "(০১) অটিজম",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 95,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(02) Physical Disability",
+      "ElementTextBn": "(০২) শারীরিক প্রতিবন্ধিতা",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 96,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(03) Long term mental illness disability",
+      "ElementTextBn": "(০৩) দীর্ঘস্থায়ী মানসিক অসুস্থতাজানিত প্রতিবন্ধিতা ",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 97,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(04) Visual disability",
+      "ElementTextBn": "(০৪) দৃষ্টিপ্রতিবন্ধিতা ",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 98,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(05) Vocal Disability",
+      "ElementTextBn": "(০৫) বাকপ্রতিবন্ধিতা",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 99,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(06) Intellectual Disability",
+      "ElementTextBn": "(০৬) বুদ্ধি প্রতিবন্ধিতা",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 100,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(07) Hearing Disability",
+      "ElementTextBn": "(০৭) শ্রবণ প্রতিবন্ধিতা",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 101,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(08) Hearing and Visual Disability",
+      "ElementTextBn": "(০৮) শ্রবণদৃষ্টি প্রতিবন্ধিতা",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 102,
+      "ElementId": 9,
+      "ElementOrder": 9,
+      "ElementTextEn": "(10) Cerebral Palsy",
+      "ElementTextBn": "(১০) সেরিব্রালপালসি ",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 103,
+      "ElementId": 10,
+      "ElementOrder": 10,
+      "ElementTextEn": "(11) Multiple Disability",
+      "ElementTextBn": "(১১) বহুমাত্রিক প্রতিবন্ধিতা ",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 104,
+      "ElementId": 11,
+      "ElementOrder": 11,
+      "ElementTextEn": "(12) Down Syndrome",
+      "ElementTextBn": "(১২) ডাউন সিনড্রম",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 105,
+      "ElementId": 12,
+      "ElementOrder": 12,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "disabilityType",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 106,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Mild",
+      "ElementTextBn": "(১) মৃদু",
+      "ElementTable": "degreeofDisability",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 107,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Moderate",
+      "ElementTextBn": "(২) মাঝারি",
+      "ElementTable": "degreeofDisability",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 108,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) Severe",
+      "ElementTextBn": "(৩) তীব্র",
+      "ElementTable": "degreeofDisability",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 109,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "(1) Not needed",
+      "ElementTextBn": "(১) প্রয়োজন নেই",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 110,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "(2) Stick",
+      "ElementTextBn": "(২) লাঠি",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 111,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "(3) White Stick",
+      "ElementTextBn": "(৩) সাদাছড়ি ",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 112,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "(4) Wheel Chair",
+      "ElementTextBn": "(৪) হুইল চেয়ার",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 113,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "(5) Tricycle",
+      "ElementTextBn": "(৫) ট্রাই সাইকেল ",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 114,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "(6) Clutch",
+      "ElementTextBn": "(৬) ক্র্যাচ ",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 115,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "(7) Trolly",
+      "ElementTextBn": "(৭) ট্রলি",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 116,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "(8) Walker",
+      "ElementTextBn": "(৮) ওয়াকার ",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 117,
+      "ElementId": 9,
+      "ElementOrder": 9,
+      "ElementTextEn": "(10) Artificial Leg",
+      "ElementTextBn": "(১০) কৃত্রিম পা",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 118,
+      "ElementId": 10,
+      "ElementOrder": 10,
+      "ElementTextEn": "(11) Special Shoe",
+      "ElementTextBn": "(১১) বিশেষ জুতা",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 119,
+      "ElementId": 11,
+      "ElementOrder": 11,
+      "ElementTextEn": "(12) Artificial Arm",
+      "ElementTextBn": "(১২) কৃত্রিম হাত",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 120,
+      "ElementId": 12,
+      "ElementOrder": 12,
+      "ElementTextEn": "(13) Hearing Aid",
+      "ElementTextBn": "(১৩) শ্রবণ যন্ত্র",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 121,
+      "ElementId": 13,
+      "ElementOrder": 13,
+      "ElementTextEn": "(14) White / Black spectacles",
+      "ElementTextBn": "(১৪) সাদা/ কালো চশমা",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 122,
+      "ElementId": 14,
+      "ElementOrder": 14,
+      "ElementTextEn": "(15) Flint glass",
+      "ElementTextBn": "(১৫) আতশী  কাঁচ ",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 123,
+      "ElementId": 15,
+      "ElementOrder": 15,
+      "ElementTextEn": "(9) Others",
+      "ElementTextBn": "(৯) অন্যান্য",
+      "ElementTable": "assistanceforPWD",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 124,
+      "ElementId": 1,
+      "ElementOrder": 1,
+      "ElementTextEn": "A+",
+      "ElementTextBn": "A+",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 125,
+      "ElementId": 2,
+      "ElementOrder": 2,
+      "ElementTextEn": "B+",
+      "ElementTextBn": "B+",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 126,
+      "ElementId": 3,
+      "ElementOrder": 3,
+      "ElementTextEn": "A-",
+      "ElementTextBn": "A-",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 127,
+      "ElementId": 4,
+      "ElementOrder": 4,
+      "ElementTextEn": "B-",
+      "ElementTextBn": "B-",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 128,
+      "ElementId": 5,
+      "ElementOrder": 5,
+      "ElementTextEn": "O+",
+      "ElementTextBn": "O+",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 129,
+      "ElementId": 6,
+      "ElementOrder": 6,
+      "ElementTextEn": "O-",
+      "ElementTextBn": "O-",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 130,
+      "ElementId": 7,
+      "ElementOrder": 7,
+      "ElementTextEn": "AB+",
+      "ElementTextBn": "AB+",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    },
+    {
+      "PwdFormEntityId": 131,
+      "ElementId": 8,
+      "ElementOrder": 8,
+      "ElementTextEn": "AB-",
+      "ElementTextBn": "AB-",
+      "ElementTable": "bloodGroup",
+      "Status": 1
+    }
+  ]
+}

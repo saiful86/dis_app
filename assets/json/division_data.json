@@ -1,0 +1,52 @@
+{
+  "Division": [
+    {
+      "DivisionId": 1,
+      "DivisionCode": "10",
+      "DivisionNameEng": "BARISHAL",
+      "DivisionNameBng": "বরিশাল"
+    },
+    {
+      "DivisionId": 2,
+      "DivisionCode": "20",
+      "DivisionNameEng": "CHATTOGRAM",
+      "DivisionNameBng": "চট্টগ্রাম"
+    },
+    {
+      "DivisionId": 3,
+      "DivisionCode": "40",
+      "DivisionNameEng": "KHULNA",
+      "DivisionNameBng": "খুলনা"
+    },
+    {
+      "DivisionId": 4,
+      "DivisionCode": "50",
+      "DivisionNameEng": "RAJSHAHI",
+      "DivisionNameBng": "রাজশাহী"
+    },
+    {
+      "DivisionId": 5,
+      "DivisionCode": "60",
+      "DivisionNameEng": "SYLHET",
+      "DivisionNameBng": "সিলেট"
+    },
+    {
+      "DivisionId": 6,
+      "DivisionCode": "55",
+      "DivisionNameEng": "RANGPUR",
+      "DivisionNameBng": "রংপুর"
+    },
+    {
+      "DivisionId": 7,
+      "DivisionCode": "30",
+      "DivisionNameEng": "DHAKA",
+      "DivisionNameBng": "ঢাকা"
+    },
+    {
+      "DivisionId": 8,
+      "DivisionCode": "45",
+      "DivisionNameEng": "MYMENSINGH",
+      "DivisionNameBng": "ময়মনসিংহ"
+    }
+  ]
+}

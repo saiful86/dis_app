@@ -1,0 +1,452 @@
+{
+  "District": [
+    {
+      "DistrictId": 1,
+      "DivisionCode": "10",
+      "DistrictCode": "04",
+      "DistrictNameEng": "BARGUNA",
+      "DistrictNameBng": "বরগুনা"
+    },
+    {
+      "DistrictId": 2,
+      "DivisionCode": "10",
+      "DistrictCode": "06",
+      "DistrictNameEng": "BARISHAL",
+      "DistrictNameBng": "বরিশাল"
+    },
+    {
+      "DistrictId": 3,
+      "DivisionCode": "10",
+      "DistrictCode": "09",
+      "DistrictNameEng": "BHOLA",
+      "DistrictNameBng": "ভোলা"
+    },
+    {
+      "DistrictId": 4,
+      "DivisionCode": "10",
+      "DistrictCode": "42",
+      "DistrictNameEng": "JHALOKATI",
+      "DistrictNameBng": "ঝালকাঠি"
+    },
+    {
+      "DistrictId": 5,
+      "DivisionCode": "10",
+      "DistrictCode": "78",
+      "DistrictNameEng": "PATUAKHALI",
+      "DistrictNameBng": "পটুয়াখালী"
+    },
+    {
+      "DistrictId": 6,
+      "DivisionCode": "10",
+      "DistrictCode": "79",
+      "DistrictNameEng": "PIROJPUR",
+      "DistrictNameBng": "পিরোজপুর"
+    },
+    {
+      "DistrictId": 7,
+      "DivisionCode": "20",
+      "DistrictCode": "03",
+      "DistrictNameEng": "BANDARBAN",
+      "DistrictNameBng": "বান্দরবান"
+    },
+    {
+      "DistrictId": 8,
+      "DivisionCode": "20",
+      "DistrictCode": "12",
+      "DistrictNameEng": "BRAHMANBARIA",
+      "DistrictNameBng": "ব্রাহ্মণবাড়িয়া"
+    },
+    {
+      "DistrictId": 9,
+      "DivisionCode": "20",
+      "DistrictCode": "13",
+      "DistrictNameEng": "CHANDPUR",
+      "DistrictNameBng": "চাঁদপুর"
+    },
+    {
+      "DistrictId": 10,
+      "DivisionCode": "20",
+      "DistrictCode": "15",
+      "DistrictNameEng": "CHATTOGRAM",
+      "DistrictNameBng": "চট্টগ্রাম"
+    },
+    {
+      "DistrictId": 11,
+      "DivisionCode": "20",
+      "DistrictCode": "19",
+      "DistrictNameEng": "CUMILLA",
+      "DistrictNameBng": "কুমিল্লা"
+    },
+    {
+      "DistrictId": 12,
+      "DivisionCode": "20",
+      "DistrictCode": "22",
+      "DistrictNameEng": "COX'S BAZAR",
+      "DistrictNameBng": "কক্সবাজার"
+    },
+    {
+      "DistrictId": 13,
+      "DivisionCode": "20",
+      "DistrictCode": "30",
+      "DistrictNameEng": "FENI",
+      "DistrictNameBng": "ফেনী"
+    },
+    {
+      "DistrictId": 14,
+      "DivisionCode": "20",
+      "DistrictCode": "46",
+      "DistrictNameEng": "KHAGRACHHARI",
+      "DistrictNameBng": "খাগড়াছড়ি"
+    },
+    {
+      "DistrictId": 15,
+      "DivisionCode": "20",
+      "DistrictCode": "51",
+      "DistrictNameEng": "LAKSHMIPUR",
+      "DistrictNameBng": "লক্ষ্মীপুর"
+    },
+    {
+      "DistrictId": 16,
+      "DivisionCode": "20",
+      "DistrictCode": "75",
+      "DistrictNameEng": "NOAKHALI",
+      "DistrictNameBng": "নোয়াখালী"
+    },
+    {
+      "DistrictId": 17,
+      "DivisionCode": "20",
+      "DistrictCode": "84",
+      "DistrictNameEng": "RANGAMATI",
+      "DistrictNameBng": "রাঙ্গামাটি"
+    },
+    {
+      "DistrictId": 18,
+      "DivisionCode": "40",
+      "DistrictCode": "01",
+      "DistrictNameEng": "BAGERHAT",
+      "DistrictNameBng": "বাগেরহাট"
+    },
+    {
+      "DistrictId": 19,
+      "DivisionCode": "40",
+      "DistrictCode": "18",
+      "DistrictNameEng": "CHUADANGA",
+      "DistrictNameBng": "চুয়াডাংগা"
+    },
+    {
+      "DistrictId": 20,
+      "DivisionCode": "40",
+      "DistrictCode": "41",
+      "DistrictNameEng": "JASHORE",
+      "DistrictNameBng": "যশোর"
+    },
+    {
+      "DistrictId": 21,
+      "DivisionCode": "40",
+      "DistrictCode": "44",
+      "DistrictNameEng": "JHENAIDAH",
+      "DistrictNameBng": "ঝিনাইদহ"
+    },
+    {
+      "DistrictId": 22,
+      "DivisionCode": "40",
+      "DistrictCode": "47",
+      "DistrictNameEng": "KHULNA",
+      "DistrictNameBng": "খুলনা"
+    },
+    {
+      "DistrictId": 23,
+      "DivisionCode": "40",
+      "DistrictCode": "50",
+      "DistrictNameEng": "KUSHTIA",
+      "DistrictNameBng": "কুষ্টিয়া"
+    },
+    {
+      "DistrictId": 24,
+      "DivisionCode": "40",
+      "DistrictCode": "55",
+      "DistrictNameEng": "MAGURA",
+      "DistrictNameBng": "মাগুরা"
+    },
+    {
+      "DistrictId": 25,
+      "DivisionCode": "40",
+      "DistrictCode": "57",
+      "DistrictNameEng": "MEHERPUR",
+      "DistrictNameBng": "মেহেরপুর"
+    },
+    {
+      "DistrictId": 26,
+      "DivisionCode": "40",
+      "DistrictCode": "65",
+      "DistrictNameEng": "NARAIL",
+      "DistrictNameBng": "নড়াইল"
+    },
+    {
+      "DistrictId": 27,
+      "DivisionCode": "40",
+      "DistrictCode": "87",
+      "DistrictNameEng": "SATKHIRA",
+      "DistrictNameBng": "সাতক্ষীরা"
+    },
+    {
+      "DistrictId": 28,
+      "DivisionCode": "50",
+      "DistrictCode": "10",
+      "DistrictNameEng": "BOGURA",
+      "DistrictNameBng": "বগুড়া"
+    },
+    {
+      "DistrictId": 29,
+      "DivisionCode": "50",
+      "DistrictCode": "38",
+      "DistrictNameEng": "JOYPURHAT",
+      "DistrictNameBng": "জয়পুরহাট"
+    },
+    {
+      "DistrictId": 30,
+      "DivisionCode": "50",
+      "DistrictCode": "64",
+      "DistrictNameEng": "NAOGAON",
+      "DistrictNameBng": "নওগাঁ"
+    },
+    {
+      "DistrictId": 31,
+      "DivisionCode": "50",
+      "DistrictCode": "69",
+      "DistrictNameEng": "NATORE",
+      "DistrictNameBng": "নাটোর"
+    },
+    {
+      "DistrictId": 32,
+      "DivisionCode": "50",
+      "DistrictCode": "70",
+      "DistrictNameEng": "CHAPAINAWABGANJ",
+      "DistrictNameBng": "চাঁপাইনবাবগঞ্জ"
+    },
+    {
+      "DistrictId": 33,
+      "DivisionCode": "50",
+      "DistrictCode": "76",
+      "DistrictNameEng": "PABNA",
+      "DistrictNameBng": "পাবনা"
+    },
+    {
+      "DistrictId": 34,
+      "DivisionCode": "50",
+      "DistrictCode": "81",
+      "DistrictNameEng": "RAJSHAHI",
+      "DistrictNameBng": "রাজশাহী"
+    },
+    {
+      "DistrictId": 35,
+      "DivisionCode": "50",
+      "DistrictCode": "88",
+      "DistrictNameEng": "SIRAJGANJ",
+      "DistrictNameBng": "সিরাজগঞ্জ"
+    },
+    {
+      "DistrictId": 36,
+      "DivisionCode": "60",
+      "DistrictCode": "36",
+      "DistrictNameEng": "HABIGANJ",
+      "DistrictNameBng": "হবিগঞ্জ"
+    },
+    {
+      "DistrictId": 37,
+      "DivisionCode": "60",
+      "DistrictCode": "58",
+      "DistrictNameEng": "MAULVIBAZAR",
+      "DistrictNameBng": "মৌলভীবাজার"
+    },
+    {
+      "DistrictId": 38,
+      "DivisionCode": "60",
+      "DistrictCode": "90",
+      "DistrictNameEng": "SUNAMGANJ",
+      "DistrictNameBng": "সুনামগঞ্জ"
+    },
+    {
+      "DistrictId": 39,
+      "DivisionCode": "60",
+      "DistrictCode": "91",
+      "DistrictNameEng": "SYLHET",
+      "DistrictNameBng": "সিলেট"
+    },
+    {
+      "DistrictId": 40,
+      "DivisionCode": "55",
+      "DistrictCode": "27",
+      "DistrictNameEng": "DINAJPUR",
+      "DistrictNameBng": "দিনাজপুর"
+    },
+    {
+      "DistrictId": 41,
+      "DivisionCode": "55",
+      "DistrictCode": "32",
+      "DistrictNameEng": "GAIBANDHA",
+      "DistrictNameBng": "গাইবান্ধা"
+    },
+    {
+      "DistrictId": 42,
+      "DivisionCode": "55",
+      "DistrictCode": "49",
+      "DistrictNameEng": "KURIGRAM",
+      "DistrictNameBng": "কুড়িগ্রাম"
+    },
+    {
+      "DistrictId": 43,
+      "DivisionCode": "55",
+      "DistrictCode": "52",
+      "DistrictNameEng": "LALMONIRHAT",
+      "DistrictNameBng": "লালমনিরহাট"
+    },
+    {
+      "DistrictId": 44,
+      "DivisionCode": "55",
+      "DistrictCode": "73",
+      "DistrictNameEng": "NILPHAMARI ZILA",
+      "DistrictNameBng": "নীলফামারী"
+    },
+    {
+      "DistrictId": 45,
+      "DivisionCode": "55",
+      "DistrictCode": "77",
+      "DistrictNameEng": "PANCHAGARH",
+      "DistrictNameBng": "পঞ্চগড়"
+    },
+    {
+      "DistrictId": 46,
+      "DivisionCode": "55",
+      "DistrictCode": "85",
+      "DistrictNameEng": "RANGPUR",
+      "DistrictNameBng": "রংপুর"
+    },
+    {
+      "DistrictId": 47,
+      "DivisionCode": "55",
+      "DistrictCode": "94",
+      "DistrictNameEng": "THAKURGAON",
+      "DistrictNameBng": "ঠাকুরগাঁও"
+    },
+    {
+      "DistrictId": 48,
+      "DivisionCode": "30",
+      "DistrictCode": "26",
+      "DistrictNameEng": "DHAKA",
+      "DistrictNameBng": "ঢাকা"
+    },
+    {
+      "DistrictId": 49,
+      "DivisionCode": "30",
+      "DistrictCode": "29",
+      "DistrictNameEng": "FARIDPUR",
+      "DistrictNameBng": "ফরিদপুর"
+    },
+    {
+      "DistrictId": 50,
+      "DivisionCode": "30",
+      "DistrictCode": "33",
+      "DistrictNameEng": "GAZIPUR",
+      "DistrictNameBng": "গাজীপুর"
+    },
+    {
+      "DistrictId": 51,
+      "DivisionCode": "30",
+      "DistrictCode": "35",
+      "DistrictNameEng": "GOPALGANJ",
+      "DistrictNameBng": "গোপালগঞ্জ"
+    },
+    {
+      "DistrictId": 52,
+      "DivisionCode": "45",
+      "DistrictCode": "39",
+      "DistrictNameEng": "JAMALPUR",
+      "DistrictNameBng": "জামালপুর"
+    },
+    {
+      "DistrictId": 53,
+      "DivisionCode": "30",
+      "DistrictCode": "48",
+      "DistrictNameEng": "KISHOREGONJ",
+      "DistrictNameBng": "কিশোরগঞ্জ"
+    },
+    {
+      "DistrictId": 54,
+      "DivisionCode": "30",
+      "DistrictCode": "54",
+      "DistrictNameEng": "MADARIPUR",
+      "DistrictNameBng": "মাদারীপুর"
+    },
+    {
+      "DistrictId": 55,
+      "DivisionCode": "30",
+      "DistrictCode": "56",
+      "DistrictNameEng": "MANIKGANJ",
+      "DistrictNameBng": "মানিকগঞ্জ"
+    },
+    {
+      "DistrictId": 56,
+      "DivisionCode": "30",
+      "DistrictCode": "59",
+      "DistrictNameEng": "MUNSHIGANJ",
+      "DistrictNameBng": "মুন্সিগঞ্জ"
+    },
+    {
+      "DistrictId": 57,
+      "DivisionCode": "45",
+      "DistrictCode": "61",
+      "DistrictNameEng": "MYMENSINGH",
+      "DistrictNameBng": "ময়মনসিংহ"
+    },
+    {
+      "DistrictId": 58,
+      "DivisionCode": "30",
+      "DistrictCode": "67",
+      "DistrictNameEng": "NARAYANGANJ",
+      "DistrictNameBng": "নারায়ণগঞ্জ"
+    },
+    {
+      "DistrictId": 59,
+      "DivisionCode": "30",
+      "DistrictCode": "68",
+      "DistrictNameEng": "NARSINGDI",
+      "DistrictNameBng": "নরসিংদী"
+    },
+    {
+      "DistrictId": 60,
+      "DivisionCode": "45",
+      "DistrictCode": "72",
+      "DistrictNameEng": "NETRAKONA",
+      "DistrictNameBng": "নেত্রকোনা"
+    },
+    {
+      "DistrictId": 61,
+      "DivisionCode": "30",
+      "DistrictCode": "82",
+      "DistrictNameEng": "RAJBARI",
+      "DistrictNameBng": "রাজবাড়ী"
+    },
+    {
+      "DistrictId": 62,
+      "DivisionCode": "30",
+      "DistrictCode": "86",
+      "DistrictNameEng": "SHARIATPUR",
+      "DistrictNameBng": "শরীয়তপুর"
+    },
+    {
+      "DistrictId": 63,
+      "DivisionCode": "45",
+      "DistrictCode": "89",
+      "DistrictNameEng": "SHERPUR",
+      "DistrictNameBng": "শেরপুর"
+    },
+    {
+      "DistrictId": 64,
+      "DivisionCode": "30",
+      "DistrictCode": "93",
+      "DistrictNameEng": "TANGAIL",
+      "DistrictNameBng": "টাঙ্গাইল"
+    }
+  ]
+}

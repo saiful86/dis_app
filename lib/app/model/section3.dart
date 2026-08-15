@@ -1,0 +1,57 @@
+class Section3 {
+
+  final String? isdifficultToSee;
+  final String? isWearingSpectacles;
+  final String? isdifficultToSeeDayorNight;
+  final String? isdifficultToHear;
+  final String? isHearingAid;
+  final String? isdifficultToWalk;
+  final String? isdifficultTowearDress;
+  final String? isdifficultToMovingHands;
+  final String? isdifficultToUndersatnd;
+  final String? isdifficultToSeatStnad;
+  final String? isSeeHearAnyExistance;
+  final String? isangryORbaseless;
+  final String? isdelayToUnderstandSpeech;
+  final String? isDifferentphysicalappearance;
+  final String? isDifficultToExpressmindState;
+  final String? isAnyEyecontact;
+  final String? isBeingAlone;
+  final String? isDifficultToPlayImaginaryGame;
+  final String? isExpressAnger;
+  final String? urineorstool;
+  final String? isProblemSpeaking;
+  final String? isSleepingProblem;
+  final String? isProblemHitting;
+  final String? isCryAlone;
+  final String? isRepeatedbehaviour;
+  final String? isEpilepsy;
+
+  Section3({
+      this.isdifficultToSee = "",
+      this.isWearingSpectacles = "",
+      this.isdifficultToSeeDayorNight = "",
+      this.isdifficultToHear = "",
+      this.isHearingAid = "",
+      this.isdifficultToWalk = "",
+      this.isdifficultTowearDress = "",
+      this.isdifficultToMovingHands = "",
+      this.isdifficultToUndersatnd = "",
+      this.isdifficultToSeatStnad = "",
+      this.isSeeHearAnyExistance = "",
+      this.isangryORbaseless = "",
+      this.isdelayToUnderstandSpeech = "",
+      this.isDifferentphysicalappearance = "",
+      this.isDifficultToExpressmindState = "",
+      this.isAnyEyecontact = "",
+      this.isBeingAlone = "",
+      this.isDifficultToPlayImaginaryGame = "",
+      this.isExpressAnger = "",
+      this.urineorstool = "",
+      this.isProblemSpeaking = "",
+      this.isSleepingProblem = "",
+      this.isProblemHitting = "",
+      this.isCryAlone = "",
+      this.isRepeatedbehaviour = "",
+      this.isEpilepsy = ""});
+}

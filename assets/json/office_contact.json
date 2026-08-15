@@ -1,0 +1,731 @@
+{"data":[
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্ য ালে-১",
+		"phone":"৪৭৪৪০৯৮৭",
+		"mobile":"01708414472",
+		"email":"ucdo1.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্ য ালে-১, ৩২, বিবিলারী যরাি, যগন্ডাবরো, ঢাকা"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে-২",
+		"phone":"৯৩৫২৩৭১",
+		"mobile":"01708414473",
+		"email":"ucdo2.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-২,16 শহীদ সাাংবাবদক যসবলনা পারভীন সড়ক,  (৪র্ য তলা), মগবাজার,  ঢাকা"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে-৩",
+		"phone":"৭৩৪১৬৮৪",
+		"mobile":"01708414474",
+		"email":"ucdo3.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৩,১৮/২/এ, আরমাবনসtালা, বাবু বাজার, ঢাকা"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে- ৪",
+		"phone":"৭২১৬০৯২",
+		"mobile":"01708414475",
+		"email":"ucdo4.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে- ৪,১৯৩/এ বতলপাপাড়া, ঢাকা"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে-৫",
+		"phone":"৯৬৬৪৫৬৫",
+		"mobile":"01708414476",
+		"email":"ucdo5.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৫,(আবজমপুর বশশু পবরবার)  আবজমপুর, ঢাকা।"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে-৬",
+		"phone":"44822165",
+		"mobile":"01708414477",
+		"email":"ucdo6.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৬,৩/২০ হুমায়ুন যরাি, যমাহাম্মদপুর, ঢাকা।"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে-৭",
+		"phone":"58152710",
+		"mobile":"01708414478",
+		"email":"ucdo7.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৭,১২৭, যতজকুবনপাড়া, যতজগাঁও, ঢাকা।"
+	},
+	{
+		"division":"DHAKA",
+		"district":"DHAKA",
+		"office":"শহর সমাজসসবা কার্াযলে-৮",
+		"phone":"৮০৩৩৪০৮",
+		"mobile":"01708414479",
+		"email":"ucdo8.dhaka@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৮,প্রাবতষ্ঠাবনক প্লt নাং ৪১, যরাি-৬, ব্লক বস, যসকশন-১৩, বমরপুর, ঢাকা।"
+	},
+	{
+		"division":"DHAKA",
+		"district":"NARAYANGANG",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"৭৬৩০৬৭৬",
+		"mobile":"01708414490",
+		"email":"ucdo.narayanganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,১১/১ আজসমরী ভবন, কসলজ যরাি, গলাবিপার যমাড়, নারােণগঞ্জ।"
+	},
+	{
+		"division":"DHAKA",
+		"district":"TANGAIL",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৯২১-৬১৯৬১",
+		"mobile":"01708414496",
+		"email":"ucdo.tangail@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,আকুর tাকুর পাড়া, tাাংগাইল"
+	},
+	{
+		"division":"DHAKA",
+		"district":"MYMENSINGH",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৯১-৬৬৯২৪",
+		"mobile":"01708414489",
+		"email":"ucdo.mymensingh@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,১৭৪/ আর যক বমশন যরাি, মেমনবসাংহ"
+	},
+	{
+		"division":"DHAKA",
+		"district":"JAMALPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"৩৯৮১-৬৩৪৫৭",
+		"mobile":"01708414484",
+		"email":"ucdo.jamalpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,যদওোনপাড়া, জামালপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"FARIDPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৬৩১-৬৩২৬৯",
+		"mobile":"01708414480",
+		"email":"ucdo.faridpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,২ নাং হাসবলী, যগাপালপুর, Wবরদপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"GAZIPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০২-৪৯২৭৩0৬৮",
+		"mobile":"01708414481",
+		"email":"ucdo1.gazipur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,যজলা প্রশাসসকর কার্াযলে, জেসদবপুর, গাজীপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"GAZIPUR",
+		"office":"শহর সমাজসসবা কার্াযলে ৪",
+		"phone":"৯৮১৬৮২৫",
+		"mobile":"01708414482",
+		"email":"ucdo2.gazipur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে ৪,৫,যবপারী যমনশন, বনমালা যরাি, tাংগী, গাজীপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"SHERPUR",
+		"office":"শহর সমাজসসবা কার্াযলে ",
+		"phone":"০৯৩১-৬২১৪৪",
+		"mobile":"01708414495",
+		"email":"ucdo.sherpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,মাধবপুর, যশরপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"SHARIATPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৬০১-৬১৪৮৪",
+		"mobile":"01708414494",
+		"email":"ucdo.shariatpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,ধানুকা, শরীেতপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"GOPLAGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০২-৬৬৮২২৩৬",
+		"mobile":"01708414483",
+		"email":"ucdo.gopalganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,যপৌরভবন (তে তলা), যগাপালগঞ্জ"
+	},
+	{
+		"division":"DHAKA",
+		"district":"NARSINGDI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০২-৯৪৫১৬৮১",
+		"mobile":"01708414492",
+		"email":"ucdo.norshingdi@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে"
+	},
+	{
+		"division":"DHAKA",
+		"district":"MANIKGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০২-7710998",
+		"mobile":"01708414487",
+		"email":"ucdo.manikganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,২৩ শবহদ স্মরণী ওোরসলসসগt, মাবনকগঞ্জ"
+	},
+	{
+		"division":"DHAKA",
+		"district":"MUNSHIGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414488",
+		"email":"ucdo.munshiganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,বভটিবসল মবির, tাওোর বববডাং, মুন্সীগঞ্জ"
+	},
+	{
+		"division":"DHAKA",
+		"district":"NETRAKONA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৯৫১-৬২৫৯৮",
+		"mobile":"01708414491",
+		"email":"ucdo.netrokona@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,পারলা, ঢাকা বাসষ্ট্যান্ড, নত্রসকাণা"
+	},
+	{
+		"division":"DHAKA",
+		"district":"KISHOREGONJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৯৪১-৬২৩৮০",
+		"mobile":"01708414485",
+		"email":"ucdo.kishoreganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,লস্কর বভলা, আখড়া বাজার, বকসশারগঞ্জ"
+	},
+	{
+		"division":"DHAKA",
+		"district":"MADARIPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৬৬১-৬১৭১৩",
+		"mobile":"01708414486",
+		"email":"ucdo.madaripur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,নতুন শহর, মাদারীপুর"
+	},
+	{
+		"division":"DHAKA",
+		"district":"RAJBARI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৬৪১-৬৫৮২২",
+		"mobile":"01708414493",
+		"email":"ucdo.rajbari@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,সজনকািা, রাজবাড়ী"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"CHATTOGRAM",
+		"office":"শহর সমাজসসবা কার্যালয় -১",
+		"phone":"০৩১-২৮৬৩৬৪৬",
+		"mobile":"01708414460",
+		"email":"",
+		"address":"শহর সমাজসসবা কার্াযলে-১,১২৪, যমাবমন যরাি, িট্টগ্রাম"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"CHATTOGRAM",
+		"office":"শহর সমাজসসবা কার্যালয় -২",
+		"phone":"০৩১-৬১১৮৩৪",
+		"mobile":"01708414461",
+		"email":"ucdo2.chittagong@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্যালয়-২,৪৮০ স্ট্যান্ড রোড,চট্টগ্রাম"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"CHATTOGRAM",
+		"office":"শহর সমাজসসবা কার্াযলে-৩",
+		"phone":"০৩১-২৮৫৪২৯২",
+		"mobile":"01708414462",
+		"email":"ucdo3.chittagong@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৩,যদবপাহাড়, কসলজ যরাি, িট্টগ্রাম"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"BANDARBAN",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩৬১-৬৩৩১৫",
+		"mobile":"01708414456",
+		"email":"ucdo1.bandarban@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,যমম্বার পাড়া, বািরবান"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"BANDARBAN",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩৬১-৭১০২০",
+		"mobile":"01708414457",
+		"email":"ucdo2.bandarban@dss.gov.b d",
+		"address":"শহর সমাজসসবা কার্াযলে,লামা, বািরবন"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"KHAGRACHHARI",
+		"office":"",
+		"phone":"",
+		"mobile":"",
+		"email":"",
+		"address":""
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"KHAGRACHHARI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩৭১-৬২৫২২",
+		"mobile":"01708414466",
+		"email":"ucdo1.khagrachari@dss.gov. bd",
+		"address":"শহর সমাজসসবা কার্াযলে,হাসপাতাল যরাি, খাগড়াছবড়"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"KHAGRACHHARI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩৭১৪৬১১৫",
+		"mobile":"01708414467",
+		"email":"ucdo2.khagrachari@dss.gov. bd",
+		"address":"শহর সমাজসসবা কার্াযলে,রামগড়, খাগড়াছবড়"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"RANGAMATI",
+		"office":"শহর সমাজসসবা কার্াযলে, রাঙামাটি",
+		"phone":"০৩৫১-৭১৩২৮",
+		"mobile":"01708414471",
+		"email":"ucdo1.rangamati@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে, রাঙামাটি"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"RANGAMATI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩৫১-৬৩৩৯৫",
+		"mobile":"01708414471",
+		"email":"ucdo2.rangamati@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,নতুন বাজার, কাপ্তাই, রাঙামাটি"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"COX'S BAZAR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩৪১-৬৪২৮২",
+		"mobile":"01708414464",
+		"email":"ucdo.coxsbazar@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,বনউ সাবকযt হাউজ যরাি, কক্সবাজার"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"NOAKHALI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৩২১-৬১৪৬৩",
+		"mobile":"01708414469",
+		"email":"ucdo.noakhali@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,মাইজবদ যকাt,য যনাোখালী"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"CUMILLA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৮১-৬১৬৪৩",
+		"mobile":"01708414463",
+		"email":"ucdo.comilla@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,কাপ্তান বাজার, কুবমল্লা"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"BRAHMANBARIA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৮৫১-৫৮২০৪",
+		"mobile":"01708414458",
+		"email":"ucdo.brahmanbaria@dss.gov. bd",
+		"address":"শহর সমাজসসবা কার্াযলে,সমাজসসবা কমসপ্লক্স, ঘাটুরা, ব্রাহ্মণবাবড়ো"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"FENI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414465",
+		"email":"ucdo.feni@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,বরকত মসহাল, ১০৫ হাজী বরোজ উবিন সড়ক, বারাবহপুর, যWনী"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"CHANDPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৮৪১-৬৭৮১৭",
+		"mobile":"01708414459",
+		"email":"ucdo.chandpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,যষ্ট্বিোম যরাি, িাঁদপুর"
+	},
+	{
+		"division":"CHATTOGRAM",
+		"district":"LAKSHMIPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414468",
+		"email":"ucdo.laksmipur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,বাগবাবড়, রােপুর যরাি, লক্ষীপুর"
+	},
+	{
+		"division":"KHULNA",
+		"district":"KHULNA",
+		"office":"শহর সমাজসসবা কার্াযলে-১",
+		"phone":"০৪১-৭২৫৭১৩",
+		"mobile":"01708414501",
+		"email":"ucdo1.khulna@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-১, Wারাজীপাড়া, খুলনা।"
+	},
+	{
+		"division":"KHULNA",
+		"district":"KHULNA",
+		"office":"শহর সমাজসসবা কার্াযলে-২",
+		"phone":"০৪১-৭৩০১৮৫",
+		"mobile":"01708414502",
+		"email":"ucdo2.khulna@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-২, ৩/১ রুপসা স্ট্ান্ড যরাি,  খুলনা।"
+	},
+	{
+		"division":"KHULNA",
+		"district":"KHULNA",
+		"office":"শহর সমাজসসবা কার্াযলে-৩",
+		"phone":"০৪১-৭৬০০৭৯",
+		"mobile":"01708414503",
+		"email":"ucdo3.khulna@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে-৩, বসবিক বভলা, বাড়ী নাং ৫, যরাি নাং-১৮, খাবলশপুর, খুলনা"
+	},
+	{
+		"division":"KHULNA",
+		"district":"KUSHTIA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭১-৬১৫৫৭",
+		"mobile":"01708414504",
+		"email":"ucdo.kushtia@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,মাহতাব উবিন আহম্মদ সড়ক, যকাtপয াড়া, কুবষ্ট্ো"
+	},
+	{
+		"division":"KHULNA",
+		"district":"JASHORE",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪২১-৬৭৯২০",
+		"mobile":"01708414499",
+		"email":"ucdo.jessore@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে, এইি এম এম যরাি, যলান অবWস পাড়া, র্সশার"
+	},
+	{
+		"division":"KHULNA",
+		"district":"CHUADANGA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭৬১-৬২১৮৬",
+		"mobile":"01708414498",
+		"email":"ucdo.chuadanga@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে , ৩৮ আরামপাড়া, কসলজ যরাি চুোিাাংগা"
+	},
+	{
+		"division":"KHULNA",
+		"district":"BAGERHAT",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৬৮-৬৪৫৪৬",
+		"mobile":"01708414497",
+		"email":"ucdo.bagerhat@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে, আবলো মাদ্রাসা যরাি, বাসগরহাt যপৌরসভা, বাসগরহাt"
+	},
+	{
+		"division":"KHULNA",
+		"district":"SATKHIRA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৭১-৬৫৪৪১",
+		"mobile":"01708414508",
+		"email":"ucdo.satkhira@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে সরকাবর কসলজ যরাি, মবঞ্জতপুর, সাতক্ষীরা"
+	},
+	{
+		"division":"KHULNA",
+		"district":"JHENAIDAH",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৫১-৬৩৩৬৯",
+		"mobile":"01708414500",
+		"email":"ucdo.jhenaidah@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে রাজ্জাক কমসপ্লক্স (৩ে তলা), অগ্নীববনা সড়ক, চুোিাঙ্গা বাস স্ট্ান্ড, বিনাইদহ"
+	},
+	{
+		"division":"KHULNA",
+		"district":"MAGURA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414505",
+		"email":"ucdo.magura@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে আর এস ভবন (তে তলা), যস্ট্বিোম যগt, মাগুরা"
+	},
+	{
+		"division":"KHULNA",
+		"district":"NARAIL",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414507",
+		"email":"ucdo.narail@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে, ১১৮ নড়াইল মাগুড়া সড়ক, আনূর কমসপ্লক্স (৩ে তলা), নড়াইল"
+	},
+	{
+		"division":"KHULNA",
+		"district":"MEHERPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭৯১৬৩৪৫৭",
+		"mobile":"01708414506",
+		"email":"ucdo.meherpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে মবল্লক পাড়া, যমসহরপুর"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"RAJSHAHI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭২১-৭৬০৭১৩",
+		"mobile":"01708414515",
+		"email":"ucdo.rajshahi@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে সপুরা (সস্ট্বিোম উত্তর বদসক), রাজশাহী"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"NATORE",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414513",
+		"email":"ucdo.natore@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে কানাইখালী, নাসtার"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"CHAPAINAWABGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭৮১-৫২০১৭",
+		"mobile":"01708414510",
+		"email":"ucdo.chapainawabganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে অকট্রে যমাড়, িাঁপাইনবাবগঞ্জ"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"NAOGAON",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭৪১-৬২৩৩৬",
+		"mobile":"01708414512",
+		"email":"ucdo.naogaon@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে (বসেজ যহাম) পারনওগাঁ, নওগাঁ"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"BOGURA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫১-৭৮১৩০",
+		"mobile":"01708414509",
+		"email":"ucdo.bogra@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে মালতী নগর, বগুড়া"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"JOYPURHAT",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৭১-৫১৩৩১",
+		"mobile":"01708414511",
+		"email":"ucdo.joypurhat@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে সবুজ নগর, পশু হাসপাতাল যরাি জেপুরহাt"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"PABNA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭৩১-৬৬২৮৪",
+		"mobile":"01708414514",
+		"email":"ucdo.pabna@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে,বিবস যরাি, পাবনা"
+	},
+	{
+		"division":"RAJSHAHI",
+		"district":"SIRAJGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৭৫১-৬২৯৭৪",
+		"mobile":"01708414516",
+		"email":"ucdo.sirajganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে বভক্টবরো কসলজ যরাি, বসরাজগঞ্জ"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"RANGPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫২১-৫২৪৫৭",
+		"mobile":"01708414523",
+		"email":"ucdo.rangpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে বনউ ইবঞ্জবনোবরাং পাড়া, রাংপুর"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"LALMONIRHAT",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৯১-৬১৩৮০",
+		"mobile":"01708414520",
+		"email":"ucdo.lalmonirhat@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে যখাদ য সাপtানা, লালমবনরহাt"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"KURIGRAM",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৮১-৬১৯৬৭",
+		"mobile":"01708414519",
+		"email":"ucdo.kurigram@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে যকবিে বাস tাবমনয াল, কুবড়গ্রাম"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"NILPHAMARI ZILA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৫১-৬১৭৭৫",
+		"mobile":"01708414521",
+		"email":"ucdo.nilphamari@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে সরকাবর কসলজ যরাি, উবকসলর যমাড়, বনলWামারী"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"GAIBANDHA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৪১-৬২৫৪০",
+		"mobile":"01708414518",
+		"email":"ucdo.gaibandha@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে Eখ নগর, গাইবান্ধা"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"DINAJPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৩১-৫১৮৩০",
+		"mobile":"01708414517",
+		"email":"ucdo.dinajpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে পাGোপাড়া  বদনাজপুর"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"THAKURGAON",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414524",
+		"email":"ucdo.thakurgaon@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে তাঁতী পাড়া, ঠাকুরগাঁও"
+	},
+	{
+		"division":"RANGPUR",
+		"district":"PANCHAGARH",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৫৬৮-৬২৩৬১",
+		"mobile":"01708414522",
+		"email":"ucdo.panchagarh@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে পুরাতন পঞ্চগড়, ধাক্কামারা, পঞ্চগড়"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"BARISHAL",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৩১-৬৪১০২",
+		"mobile":"01708414450",
+		"email":"ucdo.barisal@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে কালীবাড়ী যরাি, ববরশাল"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"PATUAKHALI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৪১-৬২৬৫১",
+		"mobile":"01708414453",
+		"email":"ucdo1.patuakhali@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে কসলজ যরাি, পGোখালী"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"PATUAKHALI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৪২-৫৫৬৪০৩",
+		"mobile":"01708414455",
+		"email":"ucdo2.patuakhali@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে যখপুপাড়া, কলাপাড়া, পGোখালী"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"PIROJPUR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৬১-৬৩২২৩",
+		"mobile":"01708414454",
+		"email":"ucdo.pirojpur@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে বপসরাজপুর"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"BHOLA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৯১-৬২৩৩৪",
+		"mobile":"01708414451",
+		"email":"ucdo.bhola@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে যস্ট্বিোম সড়ক , যভালা"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"BARGUNA",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৪৪৮-৬৩১৫৩",
+		"mobile":"01708414449",
+		"email":"ucdo.barguna@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে কসলজ যরাি, বরগুনা"
+	},
+	{
+		"division":"BARISHAL",
+		"district":"JHALOKATI",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414452",
+		"email":"ucdo.jhalokathi@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে যিৌধুরী ম্যানসন, ববশবসরাি, িালকাঠি"
+	},
+	{
+		"division":"SYLHET",
+		"district":"SYLHET",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৮২১-৭২৬৭২১",
+		"mobile":"01708414528",
+		"email":"ucdo.sylhet@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে বসসলt, যস্ট্বিোম পূব য যগt, বসসলt"
+	},
+	{
+		"division":"SYLHET",
+		"district":"SUNAMGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414527",
+		"email":"ucdo.sunamganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে হাবজপাড়া বEন্ধরা ভবন, Eনামগঞ্জ"
+	},
+	{
+		"division":"SYLHET",
+		"district":"MAULVIBAZAR",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"০৮৬১-৬২৯৬২",
+		"mobile":"01708414526",
+		"email":"ucdo.moulvibazar@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে ছমরু কুঠির, ২১ পুরাতন হাসপাতাল যরাি, যমৌলভীবাজার"
+	},
+	{
+		"division":"SYLHET",
+		"district":"HABIGANJ",
+		"office":"শহর সমাজসসবা কার্াযলে",
+		"phone":"",
+		"mobile":"01708414525",
+		"email":"ucdo.habiganj@dss.gov.bd",
+		"address":"শহর সমাজসসবা কার্াযলে, হববগঞ্জ"
+	}
+]}
